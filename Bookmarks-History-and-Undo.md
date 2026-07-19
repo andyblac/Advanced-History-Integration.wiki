@@ -17,7 +17,9 @@ Bookmarks are stored by Home Assistant user and synchronized through Home Assist
 
 If server synchronization is temporarily unavailable, the bookmark remains cached on the current device and synchronization is retried later.
 
-Use the actions in the Bookmarks dialog to restore or delete saved items. Clearing all bookmarks affects the current user's bookmark library.
+Use the actions in the Bookmarks dialog to restore or delete saved items. When you load a bookmark and then change its targets, date range, comparison, visibility, or graph settings, an **Update** icon appears beside that bookmark's delete icon. Select it to replace the saved bookmark with the current chart.
+
+The **Save current** action remains available, so you can save the changed chart as a separate bookmark instead. Clearing all bookmarks affects the current user's bookmark library.
 
 ## Chart History
 
@@ -35,4 +37,3 @@ History entries contain the same chart, target, date, and comparison information
 Undo and Redo track incremental changes to the current chart, such as target or graph-setting edits. They avoid filling the History list with every small adjustment.
 
 Undo/Redo stacks are also browser-local. Restoring a bookmark or History entry does not overwrite integration-wide Card Defaults.
-
