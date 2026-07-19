@@ -1,0 +1,14 @@
+**Advanced History**
+
+- [[Home]]
+- [[Installation]]
+- [[Getting Started]]
+- [[Targets and Charts]]
+- [[Dates and Comparisons]]
+- [[Graph Settings and Card Defaults]]
+- [[Bookmarks History and Undo]]
+- [[Configuration Reference]]
+- [[Troubleshooting]]
+- [[Updating]]
+
+[GitHub repository](https://github.com/andyblac/Advanced-History-Integration)
