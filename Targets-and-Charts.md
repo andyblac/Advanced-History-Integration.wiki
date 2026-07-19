@@ -10,6 +10,17 @@ Advanced History uses Home Assistant's native target picker and supports:
 
 You can combine target types and select more than one target at a time. Duplicate resolved entities are automatically removed.
 
+## Temporarily hiding targets
+
+The original Home Assistant target chips mirror the chart legend's show/hide behaviour without changing your selection:
+
+- Select the body of a target chip to hide its series from the chart.
+- Select the muted chip again to show its series.
+- Hiding an area or device hides all series contributed by that target.
+- The chip's close icon still removes the target completely.
+
+Visibility is saved with the current chart, bookmarks, chart History, Undo and Redo.
+
 ## Removing targets
 
 - Select the close icon on a target chip to remove it.
@@ -36,4 +47,3 @@ Both graphs follow the same Energy date range. Current graph settings and suppor
 Area and device targets can resolve to many entities. **Maximum entities** in the integration configuration limits the number shown to protect recorder and browser performance. When the limit is reached, Advanced History displays a notice.
 
 Hidden registry entities are excluded unless **Include hidden entities** is enabled.
-
