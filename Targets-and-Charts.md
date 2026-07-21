@@ -42,6 +42,21 @@ Resolved entities are separated automatically:
 
 Both graphs follow the same Energy date range. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
 
+## Data-source badges
+
+Each graph displays a badge in its upper-right corner showing which Home Assistant data source the chart actually requested for its current load:
+
+- **Blue — Recorder history**: raw state history from Home Assistant's Recorder. State timelines, such as door open/closed history, use this source.
+- **Green — Long-term statistics**: aggregated long-term statistics. Eligible numeric entities can use this source even when the selected period is Today.
+- **Amber — Mixed sources**: the current chart load requested both Recorder history and long-term statistics.
+- **Loading**: Advanced History is waiting for the graph's first data request.
+
+The selected date range does not determine the badge by itself. Two graphs using the same period may show different badges because their entity types and available statistics differ. For example, an energy sensor with a suitable `state_class` may use long-term statistics while a door sensor uses Recorder history.
+
+Changing the date range or comparison starts a new detection cycle. The badge updates when the refreshed graph makes its first request and may change again if that same load subsequently requests the other source. Hover over the badge for a short explanation; the badge is informational and is not a button.
+
+The detected source for each generated graph is also included in Advanced History's privacy-safe diagnostics.
+
 ## Entity safety limit
 
 Area and device targets can resolve to many entities. **Maximum entities** in the integration configuration limits the number shown to protect recorder and browser performance. When the limit is reached, Advanced History displays a notice.
