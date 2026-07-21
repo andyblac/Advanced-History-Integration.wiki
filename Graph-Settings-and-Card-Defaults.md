@@ -1,6 +1,6 @@
 # Graph Settings and Card Defaults
 
-Advanced History uses the visual editor supplied by Statistics Graph Chart Card. There are two distinct places to use it.
+Advanced History uses the visual editor supplied by Statistics Graph Chart Card. There are separate editors for the current chart, panel defaults and More Info defaults.
 
 ## Edit the current chart
 
@@ -21,6 +21,14 @@ If a current-chart option is removed, Advanced History falls back to the corresp
 4. Find **Card Defaults**.
 
 Card Defaults can be edited directly as YAML or through **Open visual editor**. Saving the visual editor updates the YAML field immediately for review. Submit the config flow to keep the changes; canceling the config flow discards the draft.
+
+## Edit More Info Card Defaults
+
+1. Open **Settings → Devices & services → Advanced History**.
+2. Select the cog beside **More-Info**.
+3. Find **More Info Card Defaults**.
+
+These settings apply only inside entity More Info dialogs. They do not change the sidebar panel defaults or the current chart. See [[More Info Graphs]].
 
 ## Anonymous entity defaults
 
@@ -47,4 +55,3 @@ An anonymous list is also accepted and merged in order. Settings explicitly save
 - `hours_to_show` is managed through **Default hours**.
 
 Other options are passed through without being silently forced. Boolean options can be set to `false` explicitly.
-

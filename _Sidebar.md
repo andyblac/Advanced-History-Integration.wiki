@@ -6,6 +6,7 @@
 - [[Targets and Charts]]
 - [[Dates and Comparisons]]
 - [[Graph Settings and Card Defaults]]
+- [[More Info Graphs]]
 - [[Bookmarks History and Undo]]
 - [[Configuration Reference]]
 - [[Troubleshooting]]

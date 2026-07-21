@@ -16,6 +16,7 @@ It is designed for quickly selecting areas, devices, or entities and exploring t
 ## Customize and save
 
 - [[Graph Settings and Card Defaults]]
+- [[More Info Graphs]]
 - [[Bookmarks History and Undo]]
 - [[Configuration Reference]]
 

@@ -8,6 +8,16 @@
 
 Statistics Graph Chart Card is updated separately through HACS.
 
+## Updating from a version before 0.6.0
+
+Versions 0.6.0 and later add a separate More-Info service. After updating:
+
+1. Open **Settings → Devices & services → Advanced History**.
+2. Select **Add service**.
+3. Complete the **Set up More-Info** form.
+
+New installations add both services automatically. See [[More Info Graphs]].
+
 ## Manual update
 
 1. Download the new manual archive.

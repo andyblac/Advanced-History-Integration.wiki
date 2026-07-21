@@ -27,6 +27,22 @@ The loaded Advanced History frontend version is written to the browser console.
 
 Reload the page after Home Assistant has fully started. If it continues, check the browser console and Home Assistant logs for an Advanced History error.
 
+## The More Info replacement is not shown
+
+- Confirm a separate **More-Info** service appears under **Settings → Devices & services → Advanced History**.
+- If it is missing after updating from a version before 0.6.0, select **Add service** and create it.
+- Open its cog and confirm **Use Statistics Graph in More Info** is enabled.
+- Confirm Statistics Graph Chart Card is installed and registered as a dashboard resource.
+- Hard-refresh the browser after updating frontend files.
+
+## The native and replacement More Info graphs appear to redraw
+
+Confirm version 0.6.1 or later is installed, then hard-refresh the browser. When the More Info replacement is disabled, Advanced History should leave Home Assistant's native graph untouched.
+
+## Restore Home Assistant's native More Info graph
+
+Open the **More-Info** service configuration and disable **Use Statistics Graph in More Info**. See [[More Info Graphs]].
+
 ## Bookmarks are missing on another device
 
 - Confirm both devices use the same Home Assistant user.

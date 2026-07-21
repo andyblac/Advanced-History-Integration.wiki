@@ -1,6 +1,8 @@
 # Configuration Reference
 
-Open **Settings → Devices & services → Advanced History → Configure** to change integration settings after installation.
+Open **Settings → Devices & services → Advanced History**. The integration has separate **Advanced History** and **More-Info** service entries, each with its own configuration cog.
+
+## Advanced History panel settings
 
 | Setting | Description |
 | --- | --- |
@@ -16,6 +18,17 @@ Open **Settings → Devices & services → Advanced History → Configure** to c
 | **Default comparison** | Configures disabled, Energy-controlled, previous-period, or previous-year behavior. |
 | **Administrators only** | Restricts the sidebar panel to administrator users. |
 
+## More-Info settings
+
+| Setting | Description |
+| --- | --- |
+| **Use Statistics Graph in More Info** | Replaces the native graph in entity More Info dialogs. |
+| **Show chart calendar** | Enables the card's built-in date picker, initially in Day mode. |
+| **Graph card module URL** | Optional explicit resource URL when automatic detection fails. |
+| **More Info Card Defaults** | Independent Statistics Graph Chart Card defaults for entity dialogs. |
+
+See [[More Info Graphs]] for setup, default YAML and restoration of the native graph.
+
 ## Show more redirection
 
 When **Open Show more in Advanced History** is enabled, selecting **Show more** in an entity's History dialog opens Advanced History with that entity as the only target.
@@ -30,5 +43,4 @@ Set an explicit URL only when the graph card uses a non-standard resource path.
 
 ## Applying changes
 
-Submitting the config flow reloads the Advanced History panel. A full Home Assistant restart is normally needed only after initial installation or an update containing Python changes.
-
+Submitting either config flow reloads the relevant Advanced History frontend configuration. A full Home Assistant restart is normally needed only after initial installation or an update containing Python changes.

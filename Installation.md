@@ -35,7 +35,10 @@ Install **Statistics Graph Chart Card** from HACS. Confirm it appears under **Se
 3. Select **Add integration**.
 4. Search for **Advanced History**.
 5. Complete the setup form.
-6. Open **Advanced History** from the sidebar.
+6. Confirm that the integration page contains both **Advanced History** and **More-Info** services.
+7. Open **Advanced History** from the sidebar.
+
+New installations create the main panel and optional More Info graph-replacement services together. The replacement can be disabled or configured independently. See [[More Info Graphs]].
 
 ## Manual installation
 
@@ -56,7 +59,16 @@ The final path must be `/config/custom_components/advanced_history/manifest.json
 
 Remove any old `panel_custom` entry for Advanced History from `configuration.yaml`. The integration registers its own sidebar panel, and leaving the old entry in place can create duplicate routes.
 
+## Existing installations from before 0.6.0
+
+Add the new More-Info service after updating:
+
+1. Open **Settings → Devices & services → Advanced History**.
+2. Select **Add service**.
+3. Complete the **Set up More-Info** form.
+
+See [[More Info Graphs]] for configuration and behavior.
+
 ## Next step
 
 Continue to [[Getting Started]].
-
