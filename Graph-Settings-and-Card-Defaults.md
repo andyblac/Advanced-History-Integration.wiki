@@ -7,6 +7,8 @@ Advanced History uses the visual editor supplied by Statistics Graph Chart Card.
 Select the cog in the Advanced History header.
 
 - The editor contains the entities currently resolved by the page.
+- Select **Show code editor** in the editor header to edit the complete current-chart configuration as YAML. Select **Show visual editor** to switch back without losing valid draft changes.
+- Invalid YAML, or YAML whose root is not a mapping, cannot be saved.
 - Saving stores the result only in the current chart.
 - Changes are included in Undo/Redo, Bookmarks, and chart History.
 - Current-chart changes do not alter integration-wide defaults.
@@ -49,6 +51,16 @@ entities:
 ```
 
 An anonymous list is also accepted and merged in order. Settings explicitly saved for a particular entity take precedence.
+
+## Automatic entity defaults
+
+When no explicit aggregation has been configured, Advanced History uses Home Assistant entity metadata to choose a suitable fallback:
+
+- Numeric entities with `state_class: total` or `state_class: total_increasing` use `aggregate_func: last`.
+- Other numeric entities continue to use Statistics Graph Chart Card's normal aggregation default.
+- State-timeline entities are not given a numeric aggregation.
+
+The automatic option is visible in the current chart's visual and code editors. An entity-specific setting or an anonymous `entities` default takes precedence, so choosing another aggregation such as `avg` remains an explicit override.
 
 ## Options managed by the integration
 

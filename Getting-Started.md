@@ -21,7 +21,7 @@ From left to right, the panel header provides:
 | **History** | Open recently cleared or replaced charts. |
 | **Undo** | Restore the previous incremental chart state. |
 | **Redo** | Reapply the most recently undone state. |
-| **Settings** | Open the visual editor for the current chart. |
+| **Settings** | Open the current chart editor, with visual and YAML modes. |
 | **Remove all selections** | Archive the current chart, then clear every target. |
 
 The Settings control is shown only when the configured settings path is available and the current user is an administrator.
@@ -35,4 +35,3 @@ When the last target is removed, the period returns to **Today** and comparison 
 ## Current chart versus defaults
 
 The header Settings button edits only the current chart. Integration-wide defaults are managed from the integration config flow. See [[Graph Settings and Card Defaults]].
-
