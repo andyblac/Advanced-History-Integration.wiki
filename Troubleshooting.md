@@ -64,15 +64,34 @@ If the selector is blank after returning from another dashboard, hard-refresh on
 - Avoid including hidden entities unless needed.
 - Use a shorter date range for high-frequency data.
 
+## Privacy-safe diagnostics
+
+Advanced History can generate a diagnostic report for the chart currently displayed:
+
+1. Select the cog in the Advanced History header.
+2. Select **Diagnostics** in the Graph settings footer.
+3. Review the JSON preview.
+4. Select **Copy diagnostics** and paste it into the GitHub issue inside a JSON code block.
+
+The report includes software versions, browser and timezone information, the selected date range and comparison mode, target counts, effective chart settings and non-sensitive entity metadata.
+
+Privacy filtering is always enforced and is not a user setting. The report:
+
+- does not include history or state values;
+- replaces entity IDs with aliases such as `entity_1`;
+- excludes friendly names, area/device/user and registry IDs;
+- excludes annotations, state maps, bookmarks and Home Assistant URLs.
+
+The browser user-agent string is included because browser and operating-system versions are often important when diagnosing frontend problems. The complete report is shown before copying so it can be reviewed first.
+
 ## Reporting an issue
 
 Include:
 
-- Home Assistant version;
-- Advanced History version;
-- Statistics Graph Chart Card version;
-- browser and device;
+- the copied **Diagnostics** report;
 - relevant browser-console and Home Assistant log messages;
 - exact reproduction steps.
+
+For visual or data-related problems, also include a screenshot and, when requested, a small export of the affected chart data. Diagnostics intentionally contain no history values.
 
 Open issues in the [Advanced History repository](https://github.com/andyblac/Advanced-History-Integration/issues).

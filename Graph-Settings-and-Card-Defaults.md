@@ -13,6 +13,8 @@ Select the cog in the Advanced History header.
 
 If a current-chart option is removed, Advanced History falls back to the corresponding Card Default. If no integration default exists, Statistics Graph Chart Card uses its built-in default.
 
+The editor footer also provides **Diagnostics**. This opens a privacy-safe JSON preview for reporting problems with the current chart. See [[Troubleshooting#privacy-safe-diagnostics]].
+
 ## Edit Card Defaults
 
 1. Open **Settings → Devices & services**.

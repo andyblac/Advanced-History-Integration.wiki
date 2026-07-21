@@ -21,6 +21,22 @@ Use the actions in the Bookmarks dialog to restore or delete saved items. When y
 
 The **Save current** action remains available, so you can save the changed chart as a separate bookmark instead. Clearing all bookmarks affects the current user's bookmark library.
 
+## Shareable chart links
+
+Open **Bookmarks** and select **Copy share link** to copy a link for the chart currently displayed. You do not need to save the chart as a bookmark first.
+
+The link includes the information required to recreate the chart:
+
+- selected and hidden targets;
+- start and end dates;
+- comparison mode;
+- current graph-card and entity settings;
+- graph height and default hours.
+
+Opening the link loads that snapshot as the current Advanced History chart. It does not create or update a bookmark, and subsequent changes are independent of the original chart. The receiving browser must have access to the same Home Assistant instance, Advanced History and Statistics Graph Chart Card.
+
+Shared links do not contain history values or bookmark libraries. They do contain encoded entity, area or device identifiers needed to restore the selection, so only share them with trusted users who already have appropriate access to the Home Assistant instance.
+
 ## Chart History
 
 History keeps up to ten charts that were active immediately before their targets were cleared or replaced. This includes:
