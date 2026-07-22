@@ -9,6 +9,8 @@ Open **Settings → Devices & services → Advanced History**. The integration h
 | **Panel title** | Text displayed in the sidebar and panel header. |
 | **Sidebar icon** | Material Design icon used for the sidebar item. |
 | **Maximum entities** | Safety limit for entities resolved from selected targets. |
+| **Automatic detail for large date ranges** | Uses automatic grouping for long ranges and provides an option to show finer detail. |
+| **Automatic detail threshold (days)** | Minimum range length that activates Automatic/Fine detail controls. The default is 31 days. |
 | **Default hours** | Initial graph duration before an Energy period is applied. |
 | **Graph height** | Height used for generated graph cards. |
 | **Include hidden entities** | Includes hidden registry entities when resolving area and device targets. |
@@ -18,12 +20,14 @@ Open **Settings → Devices & services → Advanced History**. The integration h
 | **Default comparison** | Configures disabled, Energy-controlled, previous-period, or previous-year behavior. |
 | **Administrators only** | Restricts the sidebar panel to administrator users. |
 
+See [[Large-Range Detail]] for mode behaviour, grouping and Card Defaults interaction.
+
 ## More-Info settings
 
 | Setting | Description |
 | --- | --- |
 | **Use Statistics Graph in More Info** | Replaces the native graph in entity More Info dialogs. |
-| **Show chart calendar** | Enables the card's built-in date picker, initially in Day mode. |
+| **Show chart calendar** | Enables the card's built-in date picker, initially showing the rolling last 24 hours on new More-Info services. |
 | **Graph card module URL** | Optional explicit resource URL when automatic detection fails. |
 | **More Info Card Defaults** | Independent Statistics Graph Chart Card defaults for entity dialogs. |
 

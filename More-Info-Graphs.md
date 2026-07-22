@@ -24,7 +24,7 @@ Open the cog beside **More-Info** to change these settings:
 | Setting | Description |
 | --- | --- |
 | **Use Statistics Graph in More Info** | Replaces the native History graph. Disable it to restore Home Assistant's graph. |
-| **Show chart calendar** | Displays Statistics Graph Chart Card's date controls. The initial calendar mode is Day. |
+| **Show chart calendar** | Displays Statistics Graph Chart Card's date controls. The initial range is the rolling last 24 hours. |
 | **Graph card module URL** | Optional explicit resource URL when automatic card detection fails. |
 | **More Info Card Defaults** | YAML defaults used only by graphs inside entity dialogs. |
 
@@ -33,6 +33,7 @@ Select **Open visual editor** below the YAML field to edit the More Info default
 ## Default behavior
 
 - Numeric entities use a timeline graph.
+- Numeric values use the entity's configured Home Assistant display precision unless the entity or card YAML explicitly sets `decimals`.
 - Categorical entities use a state timeline with raw state changes.
 - Numeric detection also uses Home Assistant's native chart and entity metadata, so a numeric entity remains numeric while its current state is `unknown` or `unavailable`.
 - Binary states use localized names such as **Open** and **Closed**.
@@ -72,9 +73,14 @@ card_background_color: transparent
 card_border: false
 card_padding: 0
 card_shadow: false
-date_picker_default_mode: day
+date_picker_default_mode: last_24h
+date_picker_modes:
+  - day
+  - week
+  - month
+  - year
+  - last_24h
 height: 240
-hours_to_show: 24
 show_legend: false
 show_now_line: false
 show_tooltip: true
@@ -105,7 +111,9 @@ Graph fill and tooltips are intentionally enabled by default even though they ad
 
 ## Calendar
 
-Enable **Show chart calendar** to add the card's built-in date picker to the More Info graph. It opens in Day mode and supports the date modes supplied by Statistics Graph Chart Card.
+Enable **Show chart calendar** to add the card's built-in date picker to the More Info graph. New More-Info services open on the rolling **Last 24 hours** range and display **D**, **W**, **M**, **Y** and **24H** shortcuts.
+
+Existing More-Info services keep their saved Card Defaults. To receive this new picker list, copy any custom More Info YAML that you need to retain, then remove and re-add the More-Info service after updating to Advanced History 0.6.14 or later.
 
 The More Info calendar is independent from the floating Energy-style selector in the Advanced History sidebar panel.
 

@@ -63,6 +63,9 @@ If the selector is blank after returning from another dashboard, hard-refresh on
 - Reduce **Maximum entities**.
 - Avoid including hidden entities unless needed.
 - Use a shorter date range for high-frequency data.
+- For a long range, select **Use automatic detail** if Fine detail is active.
+
+See [[Large-Range Detail]] for the threshold and grouping controls.
 
 ## Privacy-safe diagnostics
 

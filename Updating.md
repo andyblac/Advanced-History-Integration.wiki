@@ -8,6 +8,12 @@
 
 Statistics Graph Chart Card is updated separately through HACS.
 
+## Updating to 0.6.14
+
+Version 0.6.14 changes the default More Info calendar to a rolling 24-hour range and adds a visible **24H** shortcut beside **D**, **W**, **M** and **Y**.
+
+Existing More-Info services keep their saved Card Defaults. To receive the new picker list, copy any custom More Info YAML that you need to retain, remove the existing **More-Info** service, then add it again after updating.
+
 ## Updating from a version before 0.6.0
 
 Versions 0.6.0 and later add a separate More-Info service. After updating:

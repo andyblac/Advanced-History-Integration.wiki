@@ -42,6 +42,8 @@ Resolved entities are separated automatically:
 
 Both graphs follow the same Energy date range. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
 
+For long periods, Advanced History can use Automatic detail to let the card choose an appropriate grouping, or Fine detail when a closer view is needed. See [[Large-Range Detail]].
+
 ## Data-source badges
 
 Each graph displays a badge in its upper-right corner showing which Home Assistant data source the chart actually requested for its current load:
