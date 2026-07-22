@@ -34,6 +34,17 @@ Card Defaults can be edited directly as YAML or through **Open visual editor**. 
 
 These settings apply only inside entity More Info dialogs. They do not change the sidebar panel defaults or the current chart. See [[More Info Graphs]].
 
+## Edit an individual More Info graph
+
+Home Assistant administrators can select the cog beside **Show more** in an entity's More Info dialog to open the same visual/YAML editor for that entity alone.
+
+- Saving creates an entity-specific override on top of **More Info Card Defaults**.
+- The override is stored in Home Assistant and is available across devices.
+- Selecting **Reset** removes the entity override after confirmation and returns the graph to the global More Info defaults.
+- Other entities and the Advanced History panel are unaffected.
+
+See [[More Info Graphs#per-entity-graph-settings]] for the complete workflow.
+
 ## Anonymous entity defaults
 
 Entries under `entities` without an entity ID apply to every dynamically selected entity:

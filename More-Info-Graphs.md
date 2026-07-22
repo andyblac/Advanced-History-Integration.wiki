@@ -41,6 +41,25 @@ Select **Open visual editor** below the YAML field to edit the More Info default
 
 The replacement follows the Home Assistant user's or server's selected timezone.
 
+## Per-entity graph settings
+
+Administrators can customise the More Info graph for an individual entity without changing the defaults used by every other entity.
+
+1. Open the entity's **More Info** dialog.
+2. Select the cog beside **Show more**.
+3. Adjust the graph using the visual editor, or select **Show code editor** to edit its YAML.
+4. Select **Save**.
+
+The saved configuration is stored by Home Assistant and follows the entity across browsers and devices. It is merged on top of **More Info Card Defaults**, so options not customised for the entity continue to inherit the current defaults.
+
+The cog is shown only to Home Assistant administrators. The backend also requires administrator permission when settings are saved or reset.
+
+### Reset an entity
+
+Open the entity editor and select **Reset** to remove that entity's saved graph settings. Confirm the warning dialog to restore **More Info Card Defaults** for the entity.
+
+Resetting an entity does not change the global More Info defaults or settings saved for other entities.
+
 ## Native-style defaults
 
 The replacement uses Home Assistant theme variables so light, dark and custom themes continue controlling its appearance. When an entity template does not define its own `color` or `state_map`, Advanced History supplies Home Assistant's native first-series or binary-state colors at runtime. Explicit entity colors and state maps take precedence.
