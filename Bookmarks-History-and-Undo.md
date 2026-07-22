@@ -52,4 +52,8 @@ History entries contain the same chart, target, date, and comparison information
 
 Undo and Redo track incremental changes to the current chart, such as target or graph-setting edits. They avoid filling the History list with every small adjustment.
 
-Undo/Redo stacks are also browser-local. Restoring a bookmark or History entry does not overwrite integration-wide Card Defaults.
+Loading a bookmark starts a fresh Undo/Redo session. The buttons remain unavailable until you make a new change, after which Undo returns to the bookmark as it was loaded.
+
+Clearing every target—using **Remove all selections**, removing the final target, or applying an empty target selection—also clears Undo and Redo. The chart that existed before it was cleared remains available in chart History.
+
+Undo/Redo stacks are browser-local. Restoring a bookmark or History entry does not overwrite integration-wide Card Defaults.
