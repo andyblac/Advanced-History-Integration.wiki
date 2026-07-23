@@ -6,7 +6,11 @@
 2. Restart Home Assistant when the release contains Python changes.
 3. Hard-refresh the browser if it still loads the previous frontend version.
 
-Statistics Graph Chart Card is updated separately through HACS.
+Statistics Graph Chart Card is updated separately through HACS. Advanced History requires **Statistics Graph Chart Card v3.30 or newer**.
+
+## Updating to 0.7.0
+
+Before installing Advanced History 0.7.0, update Statistics Graph Chart Card to **v3.30 or newer** through HACS. Earlier card versions do not include all graph behavior required by this release.
 
 ## Updating to 0.6.14
 
