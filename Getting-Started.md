@@ -35,3 +35,9 @@ When the last target is removed, the period returns to **Today** and comparison 
 ## Current chart versus defaults
 
 The header Settings button edits only the current chart. Integration-wide defaults are managed from the integration config flow. See [[Graph Settings and Card Defaults]].
+
+## Open a dashboard card in Advanced History
+
+Advanced History provides a browser API that compatible custom cards can use to open their current entities, settings and date range in the panel. Card authors can add this as an optional button without making Advanced History a required dependency.
+
+See [[Advanced History API]] for the supported interface and a copy-ready implementation example.

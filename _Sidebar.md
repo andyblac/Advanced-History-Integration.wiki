@@ -10,6 +10,7 @@
 - [[More Info Graphs]]
 - [[Bookmarks History and Undo]]
 - [[Configuration Reference]]
+- [[Advanced History API]]
 - [[Troubleshooting]]
 - [[Updating]]
 

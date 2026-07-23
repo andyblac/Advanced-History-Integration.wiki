@@ -20,6 +20,10 @@ It is designed for quickly selecting areas, devices, or entities and exploring t
 - [[Bookmarks History and Undo]]
 - [[Configuration Reference]]
 
+## Card integrations
+
+- [[Advanced History API]] — open a custom card's current chart in Advanced History.
+
 ## Help and maintenance
 
 - [[Troubleshooting]]
