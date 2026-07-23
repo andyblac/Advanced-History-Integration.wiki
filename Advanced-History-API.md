@@ -24,11 +24,10 @@ The API is installed as:
 window.advancedHistory
 ```
 
-Check that API version 1 and `openCard` are available before showing or enabling an integration button:
+Check that `openCard` is available before showing or enabling an integration button:
 
 ```js
 const advancedHistoryAvailable =
-  window.advancedHistory?.apiVersion >= 1 &&
   typeof window.advancedHistory?.openCard === "function";
 ```
 
@@ -88,7 +87,7 @@ The following helper uses the card's full current configuration:
 ```js
 function openStatisticsCardInAdvancedHistory(card) {
   const api = window.advancedHistory;
-  if (api?.apiVersion < 1 || typeof api?.openCard !== "function") {
+  if (typeof api?.openCard !== "function") {
     return false;
   }
 
@@ -139,7 +138,7 @@ Because every custom card stores entities differently, `getDisplayedEntityIds()`
 ```js
 function openOtherCardInAdvancedHistory(card) {
   const api = window.advancedHistory;
-  if (api?.apiVersion < 1 || typeof api?.openCard !== "function") {
+  if (typeof api?.openCard !== "function") {
     return false;
   }
 
@@ -203,7 +202,6 @@ A card author can conditionally render a button containing Home Assistant's icon
 
 ```js
 const apiAvailable =
-  window.advancedHistory?.apiVersion >= 1 &&
   typeof window.advancedHistory?.openCard === "function" &&
   Boolean(this.hass?.panels?.["advanced-history"]);
 
@@ -239,12 +237,8 @@ The card can style `advanced-history-button` to match its existing header action
 Recommended behavior for card authors:
 
 1. Make the button opt-in, for example with `show_advanced_history_button: true`.
-2. Show it only when API version 1 is available.
+2. Show it only when `window.advancedHistory.openCard` is available.
 3. Use `config` only for Statistics Graph Chart Card; use plain `entities` for every other card.
 4. Pass the currently displayed period when the card can determine it.
 5. Keep the card usable when Advanced History is not installed.
 6. Use the Boolean return value to detect a rejected handoff.
-
-## Compatibility
-
-This page documents API version 1. Card integrations should check `apiVersion` rather than assuming that any future API version has identical behavior.
