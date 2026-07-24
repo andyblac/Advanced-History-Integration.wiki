@@ -11,13 +11,14 @@ Bookmarks are named, reusable chart snapshots. A bookmark stores:
 - comparison mode;
 - current graph-card settings;
 - entity-specific styling;
+- selected entity states and attributes, including categorical value maps;
 - graph height and default hours.
 
 Bookmarks are stored by Home Assistant user and synchronized through Home Assistant. The same user can therefore access them from different browsers or devices.
 
 If server synchronization is temporarily unavailable, the bookmark remains cached on the current device and synchronization is retried later.
 
-Use the actions in the Bookmarks dialog to restore or delete saved items. When you load a bookmark and then change its targets, date range, comparison, visibility, or graph settings, an **Update** icon appears beside that bookmark's delete icon. Select it to replace the saved bookmark with the current chart.
+Use the actions in the Bookmarks dialog to restore or delete saved items. When you load a bookmark and then change its targets, selected attributes, date range, comparison, visibility, or graph settings, an **Update** icon appears beside that bookmark's delete icon. Select it to replace the saved bookmark with the current chart.
 
 The **Save current** action remains available, so you can save the changed chart as a separate bookmark instead. Clearing all bookmarks affects the current user's bookmark library.
 
@@ -31,6 +32,7 @@ The link includes the information required to recreate the chart:
 - start and end dates;
 - comparison mode;
 - current graph-card and entity settings;
+- selected entity states and attributes, including categorical value maps;
 - graph height and default hours.
 
 Opening the link loads that snapshot as the current Advanced History chart. It does not create or update a bookmark, and subsequent changes are independent of the original chart. The receiving browser must have access to the same Home Assistant instance, Advanced History and Statistics Graph Chart Card.
@@ -46,11 +48,11 @@ History keeps up to ten charts that were active immediately before their targets
 - replacing the current chart through an entity-dialog **Show more** action;
 - another navigation action replacing a non-empty selection.
 
-History entries contain the same chart, target, date, and comparison information as bookmarks. History is browser-local because it describes that browser's navigation session.
+History entries contain the same chart, target, attribute, date, and comparison information as bookmarks. History is browser-local because it describes that browser's navigation session.
 
 ## Undo and Redo
 
-Undo and Redo track incremental changes to the current chart, such as target or graph-setting edits. They avoid filling the History list with every small adjustment.
+Undo and Redo track incremental changes to the current chart, such as target, attribute or graph-setting edits. They avoid filling the History list with every small adjustment.
 
 Loading a bookmark starts a fresh Undo/Redo session. The buttons remain unavailable until you make a new change, after which Undo returns to the bookmark as it was loaded.
 

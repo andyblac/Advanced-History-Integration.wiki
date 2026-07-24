@@ -10,13 +10,30 @@ Advanced History uses Home Assistant's native target picker and supports:
 
 You can combine target types and select more than one target at a time. Duplicate resolved entities are automatically removed.
 
+## Selecting entity attributes
+
+An explicitly selected entity chip has a tune button beside it. Select this button to choose which values from that entity are graphed:
+
+- **Entity state** graphs the entity's normal state.
+- Numeric attributes are added as numeric-history lines.
+- Categorical attributes are added as state-timeline rows.
+- More than one value from the same entity can be selected at once.
+
+At least one value must remain selected. For a categorical attribute, enter the possible recorded values as a comma-separated list. Advanced History uses that list to create the state map for the timeline; labels and colours can then be customised in Graph settings.
+
+The tune button is shown for entities selected directly. Entities resolved from an area or device continue to use their normal state.
+
+Climate, humidifier and water-heater entities automatically use Home Assistant-style current and target attributes when those attributes are available. Open the attribute selector to change which of them are displayed.
+
+Attribute selections and categorical value maps are part of the current chart. They are retained by Undo/Redo, Bookmarks, chart History and shareable links.
+
 ## Temporarily hiding targets
 
 The original Home Assistant target chips mirror the chart legend's show/hide behaviour without changing your selection:
 
-- Select the body of a target chip to hide its series from the chart.
-- Select the muted chip again to show its series.
-- Hiding an area or device hides all series contributed by that target.
+- Select the body of a target chip to hide its data from the chart.
+- Select the muted chip again to show its data.
+- Hiding an area or device hides all data contributed by that target.
 - The chip's close icon still removes the target completely.
 
 Visibility is saved with the current chart, bookmarks, chart History, Undo and Redo.

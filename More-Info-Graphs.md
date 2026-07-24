@@ -33,6 +33,9 @@ Select **Open visual editor** below the YAML field to edit the More Info default
 ## Default behavior
 
 - Numeric entities use a timeline graph.
+- Climate entities graph available current and target temperature attributes together, matching Home Assistant's native History treatment.
+- Humidifier entities graph available current and target humidity attributes together.
+- Water-heater entities graph available current and target temperature attributes together.
 - Numeric values use the entity's configured Home Assistant display precision unless the entity or card YAML explicitly sets `decimals`.
 - Categorical entities use a state timeline with raw state changes.
 - Numeric detection also uses Home Assistant's native chart and entity metadata, so a numeric entity remains numeric while its current state is `unknown` or `unavailable`.
@@ -53,6 +56,8 @@ Administrators can customise the More Info graph for an individual entity withou
 
 The saved configuration is stored by Home Assistant and follows the entity across browsers and devices. It is merged on top of **More Info Card Defaults**, so options not customised for the entity continue to inherit the current defaults.
 
+When a supported climate, humidifier or water-heater entity has multiple automatic attributes, each attribute appears as a separate entity row in the editor. Rows can be removed to select fewer attributes, and styling can be customised independently for each retained attribute. Saving preserves both the selected attributes and their per-attribute options for that entity.
+
 The cog is shown only to Home Assistant administrators. The backend also requires administrator permission when settings are saved or reset.
 
 ### Reset an entity
@@ -63,7 +68,7 @@ Resetting an entity does not change the global More Info defaults or settings sa
 
 ## Native-style defaults
 
-The replacement uses Home Assistant theme variables so light, dark and custom themes continue controlling its appearance. When an entity template does not define its own `color` or `state_map`, Advanced History supplies Home Assistant's native first-series or binary-state colors at runtime. Explicit entity colors and state maps take precedence.
+The replacement uses Home Assistant theme variables so light, dark and custom themes continue controlling its appearance. When an entity template does not define its own `color` or `state_map`, Advanced History supplies Home Assistant's native first graph colour or binary-state colours at runtime. Explicit entity colours and state maps take precedence.
 
 The card-level axis and grid settings remain visible in the YAML defaults:
 

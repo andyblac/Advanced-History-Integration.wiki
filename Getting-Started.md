@@ -8,8 +8,11 @@ After setup, select **Advanced History** in the Home Assistant sidebar.
 2. Choose one or more areas, devices, or entities.
 3. Close the target picker.
 4. Advanced History resolves the targets and creates numeric-history and state-timeline graphs as required.
+5. For an entity selected directly, use the tune button beside its chip to choose its state, numeric attributes or categorical attributes.
 
 Selected targets appear as removable chips. Entity chips include their area name when it is not already present in the friendly name.
+
+You can select several values from the same entity. Categorical attributes require a comma-separated list of their possible recorded values so Advanced History can build the state timeline. See [[Targets and Charts#selecting-entity-attributes]].
 
 ## Header controls
 

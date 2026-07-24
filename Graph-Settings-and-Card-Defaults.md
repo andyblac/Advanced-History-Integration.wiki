@@ -7,6 +7,7 @@ Advanced History uses the visual editor supplied by Statistics Graph Chart Card.
 Select the cog in the Advanced History header.
 
 - The editor contains the entities currently resolved by the page.
+- A selected entity state or attribute appears as its own entity row. Multiple rows for the same entity can therefore be styled independently.
 - Select **Show code editor** in the editor header to edit the complete current-chart configuration as YAML. Select **Show visual editor** to switch back without losing valid draft changes.
 - Invalid YAML, or YAML whose root is not a mapping, cannot be saved.
 - Saving stores the result only in the current chart.
@@ -62,6 +63,8 @@ entities:
 ```
 
 An anonymous list is also accepted and merged in order. Settings explicitly saved for a particular entity take precedence.
+
+For an entity with several selected attributes, Advanced History stores explicit row settings against the entity-and-attribute combination. Changing one attribute's colour, name or other supported option does not change the other rows from that entity.
 
 ## Automatic entity defaults
 

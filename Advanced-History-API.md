@@ -56,7 +56,7 @@ Advanced History imports:
 
 - valid entities from `config.entities`;
 - compatible chart settings;
-- compatible Statistics Graph Chart Card entity settings;
+- compatible Statistics Graph Chart Card entity settings, including `attribute` and `state_map`;
 - the original `card_header`;
 - the original `chart_mode`;
 - `enabled: false` as the entity's initial hidden state;
@@ -70,9 +70,17 @@ entities:
   - entity: sensor.indoor_temperature
     color: "#ff6251"
     enabled: false
+  - entity: climate.lounge
+    attribute: current_temperature
+    name: Current
+  - entity: climate.lounge
+    attribute: temperature
+    name: Target
 ```
 
 An entity with `enabled: false` remains selected in Advanced History but starts hidden.
+
+Multiple rows for the same entity are retained as that entity's selected attributes. Compatible per-row presentation settings are stored against the entity-and-attribute combination, and categorical `state_map` definitions are preserved. The normal entity state can be included alongside attributes by supplying a row without `attribute`.
 
 Dashboard-only layout fields and properties managed by the panel itself are intentionally omitted, including `type`, `grid_options`, `layout_options`, `view_layout`, `visibility` and `show_advanced_history_button`.
 
