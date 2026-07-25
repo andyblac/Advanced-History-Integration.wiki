@@ -16,7 +16,7 @@ Before installing Advanced History 0.7.0, update Statistics Graph Chart Card to 
 
 Version 0.6.14 changes the default More Info calendar to a rolling 24-hour range and adds a visible **24H** shortcut beside **D**, **W**, **M** and **Y**.
 
-Existing More-Info services keep their saved Card Defaults. To receive the new picker list, copy any custom More Info YAML that you need to retain, remove the existing **More-Info** service, then add it again after updating.
+Current Advanced History releases merge missing default keys into existing More-Info Card Defaults while preserving configured values. The **More-Info** service no longer needs to be removed and re-added to receive the picker list.
 
 ## Updating from a version before 0.6.0
 

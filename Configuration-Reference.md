@@ -16,7 +16,7 @@ Open **Settings → Devices & services → Advanced History**. The integration h
 | **Include hidden entities** | Includes hidden registry entities when resolving area and device targets. |
 | **Open Show more in Advanced History** | Redirects an entity dialog's History link to Advanced History. |
 | **Graph card module URL** | Optional explicit resource URL when automatic card detection fails. |
-| **Card Defaults** | Statistics Graph Chart Card defaults for newly generated charts. |
+| **Card Defaults** | Statistics Graph Chart Card defaults applied to generated charts. Explicit values are preserved when new default keys are introduced. |
 | **Default comparison** | Configures disabled, Energy-controlled, previous-period, or previous-year behavior. |
 | **Administrators only** | Restricts the sidebar panel to administrator users. |
 
@@ -29,7 +29,7 @@ See [[Large-Range Detail]] for mode behaviour, grouping and Card Defaults intera
 | **Use Statistics Graph in More Info** | Replaces the native graph in entity More Info dialogs. |
 | **Show chart calendar** | Enables the card's built-in date picker, initially showing the rolling last 24 hours on new More-Info services. |
 | **Graph card module URL** | Optional explicit resource URL when automatic detection fails. |
-| **More Info Card Defaults** | Independent Statistics Graph Chart Card defaults for entity dialogs. |
+| **More Info Card Defaults** | Independent Statistics Graph Chart Card defaults for entity dialogs. Explicit values are preserved when new default keys are introduced. |
 
 See [[More Info Graphs]] for setup, default YAML and restoration of the native graph.
 

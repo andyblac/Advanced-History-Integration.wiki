@@ -90,6 +90,7 @@ show_legend: false
 show_now_line: false
 show_tooltip: true
 state_timeline_corner_radius: 0
+state_timeline_label_font_size: 14
 x_axis_color: var(--primary-text-color)
 x_axis_date_color: var(--primary-text-color)
 x_axis_font_size: 12
@@ -110,7 +111,7 @@ entities:
   smooth: true
 ```
 
-These listed options are visible configuration defaults, not hidden overrides. Change or remove an option in the More Info config flow to hand that setting back to Statistics Graph Chart Card.
+These listed options are visible configuration defaults, not hidden overrides. Explicit values saved in the More Info config flow are preserved. When an Advanced History update introduces a new default key, it is added automatically without replacing existing values.
 
 Graph fill and tooltips are intentionally enabled by default even though they add detail beyond Home Assistant's native graph.
 
@@ -118,7 +119,7 @@ Graph fill and tooltips are intentionally enabled by default even though they ad
 
 Enable **Show chart calendar** to add the card's built-in date picker to the More Info graph. New More-Info services open on the rolling **Last 24 hours** range and display **D**, **W**, **M**, **Y** and **24H** shortcuts.
 
-Existing More-Info services keep their saved Card Defaults. To receive this new picker list, copy any custom More Info YAML that you need to retain, then remove and re-add the More-Info service after updating to Advanced History 0.6.14 or later.
+Existing More-Info services preserve their customised values. Missing default keys introduced by an Advanced History update are merged automatically, so the service does not need to be removed and re-added.
 
 The More Info calendar is independent from the floating Energy-style selector in the Advanced History sidebar panel.
 

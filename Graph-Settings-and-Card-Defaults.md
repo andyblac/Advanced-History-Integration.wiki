@@ -27,6 +27,8 @@ The editor footer also provides **Diagnostics**. This opens a privacy-safe JSON 
 
 Card Defaults can be edited directly as YAML or through **Open visual editor**. Saving the visual editor updates the YAML field immediately for review. Submit the config flow to keep the changes; canceling the config flow discards the draft.
 
+Explicitly configured values are preserved across updates. New default keys introduced by Advanced History are merged automatically into existing Card Defaults without replacing those values.
+
 ## Edit More Info Card Defaults
 
 1. Open **Settings → Devices & services → Advanced History**.
@@ -34,6 +36,12 @@ Card Defaults can be edited directly as YAML or through **Open visual editor**. 
 3. Find **More Info Card Defaults**.
 
 These settings apply only inside entity More Info dialogs. They do not change the sidebar panel defaults or the current chart. See [[More Info Graphs]].
+
+As with the panel Card Defaults, explicitly configured values are preserved and newly introduced default keys are added automatically.
+
+## State timeline label size
+
+Both the panel and More Info defaults set `state_timeline_label_font_size: 14`. This controls the state text drawn inside the coloured State Timeline segments. It does not change the entity or attribute names shown beside the timeline rows; those labels are controlled by Statistics Graph Chart Card.
 
 ## Edit an individual More Info graph
 
