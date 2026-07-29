@@ -6,27 +6,14 @@
 2. Restart Home Assistant when the release contains Python changes.
 3. Hard-refresh the browser if it still loads the previous frontend version.
 
-Statistics Graph Chart Card is updated separately through HACS. Advanced History requires **Statistics Graph Chart Card v3.30 or newer**.
+Statistics Graph Chart Card is updated separately through HACS. Update it to the latest available version before updating Advanced History so all current graph options and editor features are available.
 
-## Updating to 0.7.0
+## Pre-release configuration changes
 
-Before installing Advanced History 0.7.0, update Statistics Graph Chart Card to **v3.30 or newer** through HACS. Earlier card versions do not include all graph behavior required by this release.
+Advanced History remains in pre-release development. Configuration names can change between beta releases without migration. If YAML was saved while testing an earlier beta, update these renamed keys manually:
 
-## Updating to 0.6.14
-
-Version 0.6.14 changes the default More Info calendar to a rolling 24-hour range and adds a visible **24H** shortcut beside **D**, **W**, **M** and **Y**.
-
-Current Advanced History releases merge missing default keys into existing More-Info Card Defaults while preserving configured values. The **More-Info** service no longer needs to be removed and re-added to receive the picker list.
-
-## Updating from a version before 0.6.0
-
-Versions 0.6.0 and later add a separate More-Info service. After updating:
-
-1. Open **Settings → Devices & services → Advanced History**.
-2. Select **Add service**.
-3. Complete the **Set up More-Info** form.
-
-New installations add both services automatically. See [[More Info Graphs]].
+- Replace `series` with `attributes`.
+- Replace `include_area_on_duplicate_names` with `include_area_names`.
 
 ## Manual update
 

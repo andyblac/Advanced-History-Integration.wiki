@@ -38,6 +38,7 @@ Select **Open visual editor** below the YAML field to edit the More Info default
 - Water-heater entities graph available current and target temperature attributes together.
 - Numeric values use the entity's configured Home Assistant display precision unless the entity or card YAML explicitly sets `decimals`.
 - Categorical entities use a state timeline with raw state changes.
+- State timelines use Home Assistant's native domain- and device-class-specific state colours where those mappings are available.
 - Numeric detection also uses Home Assistant's native chart and entity metadata, so a numeric entity remains numeric while its current state is `unknown` or `unavailable`.
 - Binary states use localized names such as **Open** and **Closed**.
 - The entity's name is omitted beside a single state timeline, matching Home Assistant's More Info layout.
@@ -68,7 +69,9 @@ Resetting an entity does not change the global More Info defaults or settings sa
 
 ## Native-style defaults
 
-The replacement uses Home Assistant theme variables so light, dark and custom themes continue controlling its appearance. When an entity template does not define its own `color` or `state_map`, Advanced History supplies Home Assistant's native first graph colour or binary-state colours at runtime. Explicit entity colours and state maps take precedence.
+The replacement uses Home Assistant theme variables so light, dark and custom themes continue controlling its appearance. When an entity template does not define its own `color`, Advanced History supplies Home Assistant's native first graph colour for numeric histories.
+
+For state timelines, Advanced History supplies native state mappings for common Home Assistant domains, including binary sensors, calendars, climate entities, covers, locks, media players, switches, timers and water heaters. Explicit `state_map` entries are merged over the native mapping, so customised labels and colours take precedence. The legend uses the mapped active-state colour.
 
 The card-level axis and grid settings remain visible in the YAML defaults:
 
@@ -120,6 +123,8 @@ Graph fill and tooltips are intentionally enabled by default even though they ad
 Enable **Show chart calendar** to add the card's built-in date picker to the More Info graph. New More-Info services open on the rolling **Last 24 hours** range and display **D**, **W**, **M**, **Y** and **24H** shortcuts.
 
 Existing More-Info services preserve their customised values. Missing default keys introduced by an Advanced History update are merged automatically, so the service does not need to be removed and re-added.
+
+The Activity section below the graph follows the same selected date range. A day, week, month, year, rolling 24-hour or custom calendar selection therefore updates both the History graph and Home Assistant's Activity entries.
 
 The More Info calendar is independent from the floating Energy-style selector in the Advanced History sidebar panel.
 

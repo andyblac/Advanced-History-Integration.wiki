@@ -14,6 +14,8 @@ When a range reaches the threshold, Advanced History starts in **Automatic detai
 
 This is the recommended mode for normal use.
 
+Select the close button to dismiss the information banner without changing the active detail mode. The dismissal applies only to the current selected range. Selecting a different qualifying range shows the banner again.
+
 ## Fine detail
 
 Select **Show fine detail** in the information banner when you need a more detailed view. Advanced History then uses a finer fixed grouping suitable for the size of the selected range and shows the Group By picker so it can be adjusted further.
@@ -23,6 +25,8 @@ Fine detail may take longer to process and render, especially with many entities
 Once selected, Fine detail remains active while you change or navigate date ranges. Select **Use automatic detail** to return to automatic grouping. Clearing all chart selections also resets the mode to Automatic detail.
 
 For ranges shorter than the configured threshold, the detail banner is not shown and the normal Card Defaults apply.
+
+With the default 31-day threshold, complete calendar months qualify even when they contain only 28, 29 or 30 days.
 
 ## Configure the feature
 

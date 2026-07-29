@@ -12,7 +12,7 @@ You can combine target types and select more than one target at a time. Duplicat
 
 ## Selecting entity attributes
 
-An explicitly selected entity chip has a tune button beside it. Select this button to choose which values from that entity are graphed:
+An explicitly selected entity chip has a tune button beside it when the entity offers more than one selectable value. Select this button to choose which values from that entity are graphed:
 
 - **Entity state** graphs the entity's normal state.
 - Numeric attributes are added as numeric-history lines.
@@ -24,6 +24,8 @@ At least one value must remain selected. For a categorical attribute, enter the 
 The tune button is shown for entities selected directly. Entities resolved from an area or device continue to use their normal state.
 
 Climate, humidifier and water-heater entities automatically use Home Assistant-style current and target attributes when those attributes are available. Open the attribute selector to change which of them are displayed.
+
+The attribute-selection dialog includes the entity's area name when available, making entities with similar friendly names easier to distinguish.
 
 Attribute selections and categorical value maps are part of the current chart. They are retained by Undo/Redo, Bookmarks, chart History and shareable links.
 
@@ -58,6 +60,8 @@ Resolved entities are separated automatically:
 - Non-numeric entities appear in **State history** using a state timeline.
 
 Both graphs follow the same Energy date range. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
+
+State-history graphs retain raw Recorder transitions instead of applying numeric point auto-scaling. Advanced History also supplies Home Assistant's native state mappings and colours for supported domains while preserving explicitly configured state-map entries.
 
 For long periods, Advanced History can use Automatic detail to let the card choose an appropriate grouping, or Fine detail when a closer view is needed. See [[Large-Range Detail]].
 
