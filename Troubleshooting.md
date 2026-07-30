@@ -3,7 +3,7 @@
 ## Statistics Graph Chart Card could not be loaded
 
 1. Select **Install using HACS** on the Advanced History error screen.
-2. Install or update Statistics Graph Chart Card to **v3.30 or newer**.
+2. Install or update Statistics Graph Chart Card to **v3.32 or newer**.
 3. Return to Advanced History and select **Retry**.
 
 If it is already installed, check **Settings → Dashboards → Resources**. For an unusual resource location, enter its exact URL in **Graph card module URL** under the Advanced History configuration.

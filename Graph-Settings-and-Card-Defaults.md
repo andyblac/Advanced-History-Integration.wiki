@@ -41,7 +41,9 @@ As with the panel Card Defaults, explicitly configured values are preserved and 
 
 ## State timeline label size
 
-Both the panel and More Info defaults set `state_timeline_label_font_size: 14`. This controls the state text drawn inside the coloured State Timeline segments. It does not change the entity or attribute names shown beside the timeline rows; those labels are controlled by Statistics Graph Chart Card.
+Both the panel and More Info defaults set `state_timeline_label_font_size: 14`. With Statistics Graph Chart Card v3.32 or newer, this controls both the state text drawn inside coloured State Timeline segments and the entity or attribute names shown beside the timeline rows.
+
+Both defaults also set `include_attribute_name: true`. Attribute series therefore include their attribute display name automatically, while graphs of entity states are unchanged. Set it to `false` in Card Defaults if you prefer the card's original entity-only labels.
 
 ## Edit an individual More Info graph
 

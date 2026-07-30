@@ -4,7 +4,7 @@
 
 - Home Assistant with support for custom integrations.
 - [HACS](https://www.hacs.xyz/) is recommended.
-- [Statistics Graph Chart Card](https://github.com/cataseven/Statistics-Graph-Chart-Card) **v3.30 or newer**, installed as a Lovelace resource.
+- [Statistics Graph Chart Card](https://github.com/cataseven/Statistics-Graph-Chart-Card) **v3.32 or newer**, installed as a Lovelace resource.
 
 Statistics Graph Chart Card is a separate dependency and is not bundled with Advanced History.
 
@@ -12,7 +12,7 @@ Statistics Graph Chart Card is a separate dependency and is not bundled with Adv
 
 ### 1. Install the graph card
 
-Install **Statistics Graph Chart Card v3.30 or newer** from HACS. Confirm it appears under **Settings → Dashboards → Resources**.
+Install **Statistics Graph Chart Card v3.32 or newer** from HACS. Confirm it appears under **Settings → Dashboards → Resources**.
 
 ### 2. Add Advanced History as a custom repository
 
@@ -42,7 +42,7 @@ New installations create the main panel and optional More Info graph-replacement
 
 ## Manual installation
 
-1. Install Statistics Graph Chart Card **v3.30 or newer** and register its JavaScript file as a dashboard resource.
+1. Install Statistics Graph Chart Card **v3.32 or newer** and register its JavaScript file as a dashboard resource.
 2. Download the Advanced History manual archive.
 3. Copy the `advanced_history` directory to:
 
