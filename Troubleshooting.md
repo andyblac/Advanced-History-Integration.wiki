@@ -76,6 +76,8 @@ Advanced History can generate a diagnostic report for the chart currently displa
 3. Review the JSON preview.
 4. Select **Copy diagnostics** and paste it into the GitHub issue inside a JSON code block.
 
+![The Diagnostics action in Graph settings](images/graph-settings-diagnostics.png)
+
 The report includes software versions, browser and timezone information, the selected date range and comparison mode, target counts, privacy-safe attribute selections, effective chart settings and non-sensitive entity metadata.
 
 Privacy filtering is always enforced and is not a user setting. The report:

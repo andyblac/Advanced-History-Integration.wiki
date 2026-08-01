@@ -46,6 +46,8 @@ Select **Open visual editor** below the YAML field to edit the More Info default
 
 The replacement follows the Home Assistant user's or server's selected timezone.
 
+![A climate More Info dialog showing current and target temperatures](images/climate-more-info.png)
+
 ## Per-entity graph settings
 
 Administrators can customise the More Info graph for an individual entity without changing the defaults used by every other entity.
@@ -54,6 +56,8 @@ Administrators can customise the More Info graph for an individual entity withou
 2. Select the cog beside **Show more**.
 3. Adjust the graph using the visual editor, or select **Show code editor** to edit its YAML.
 4. Select **Save**.
+
+![The per-entity More Info graph editor](images/more-info-entity-editor.png)
 
 The saved configuration is stored by Home Assistant and follows the entity across browsers and devices. It is merged on top of **More Info Card Defaults**, so options not customised for the entity continue to inherit the current defaults.
 
@@ -125,6 +129,8 @@ Enable **Show chart calendar** to add the card's built-in date picker to the Mor
 Existing More-Info services preserve their customised values. Missing default keys introduced by an Advanced History update are merged automatically, so the service does not need to be removed and re-added.
 
 The Activity section below the graph follows the same selected date range. A day, week, month, year, rolling 24-hour or custom calendar selection therefore updates both the History graph and Home Assistant's Activity entries.
+
+![A More Info week range with the matching Activity entries](images/more-info-activity.png)
 
 The More Info calendar is independent from the floating Energy-style selector in the Advanced History sidebar panel.
 

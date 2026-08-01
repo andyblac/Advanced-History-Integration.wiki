@@ -28,6 +28,8 @@ For ranges shorter than the configured threshold, the detail banner is not shown
 
 With the default 31-day threshold, complete calendar months qualify even when they contain only 28, 29 or 30 days.
 
+![Fine detail showing daily grouping for a year comparison](images/fine-detail.jpeg)
+
 ## Configure the feature
 
 Open **Settings → Devices & services → Advanced History**, then select the cog for the **Advanced History** service.

@@ -29,6 +29,8 @@ The attribute-selection dialog includes the entity's area name when available, m
 
 Attribute selections and categorical value maps are part of the current chart. They are retained by Undo/Redo, Bookmarks, chart History and shareable links.
 
+![Selecting an entity's state and attributes](images/attribute-selector.jpeg)
+
 ## Temporarily hiding targets
 
 The original Home Assistant target chips mirror the chart legend's show/hide behaviour without changing your selection:
@@ -61,6 +63,8 @@ Resolved entities are separated automatically:
 
 Both graphs follow the same Energy date range. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
 
+![State-history timelines for several entity types](images/state-timeline.png)
+
 State-history graphs retain raw Recorder transitions instead of applying numeric point auto-scaling. Advanced History also supplies Home Assistant's native state mappings and colours for supported domains while preserving explicitly configured state-map entries.
 
 For long periods, Advanced History can use Automatic detail to let the card choose an appropriate grouping, or Fine detail when a closer view is needed. See [[Large-Range Detail]].
@@ -79,6 +83,8 @@ The selected date range does not determine the badge by itself. Two graphs using
 Changing the date range or comparison starts a new detection cycle. The badge updates when the refreshed graph makes its first request and may change again if that same load subsequently requests the other source. Hover over the badge for a short explanation; the badge is informational and is not a button.
 
 The detected source for each generated graph is also included in Advanced History's privacy-safe diagnostics.
+
+![A long-term-statistics source badge on a comparison chart](images/data-source-and-comparison.jpeg)
 
 ## Entity safety limit
 

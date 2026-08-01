@@ -39,6 +39,8 @@ Opening the link loads that snapshot as the current Advanced History chart. It d
 
 Shared links do not contain history values or bookmark libraries. They do contain encoded entity, area or device identifiers needed to restore the selection, so only share them with trusted users who already have appropriate access to the Home Assistant instance.
 
+![Bookmarks and the Copy share link action](images/bookmarks-share-links.jpeg)
+
 ## Chart History
 
 History keeps up to ten charts that were active immediately before their targets were cleared or replaced. This includes:
