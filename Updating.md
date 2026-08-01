@@ -8,9 +8,9 @@
 
 Statistics Graph Chart Card is updated separately through HACS. Update it to the latest available version before updating Advanced History so all current graph options and editor features are available.
 
-## Pre-release configuration changes
+## Legacy beta configuration changes
 
-Advanced History remains in pre-release development. Configuration names can change between beta releases without migration. If YAML was saved while testing an earlier beta, update these renamed keys manually:
+If YAML was saved while testing a beta release from before version 1.0.0, update these renamed keys manually:
 
 - Replace `series` with `attributes`.
 - Replace `include_area_on_duplicate_names` with `include_area_names`.
@@ -26,4 +26,4 @@ Advanced History remains in pre-release development. Configuration names can cha
 
 The integration version appears in Home Assistant's integration details. The frontend also writes its loaded version to the browser console.
 
-Advanced History remains in pre-release development until version 1.0.0, so review release notes before updating.
+Review the release notes before updating, especially when moving between major versions.

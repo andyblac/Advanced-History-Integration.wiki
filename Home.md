@@ -29,4 +29,4 @@ It is designed for quickly selecting areas, devices, entities and individual ent
 - [[Troubleshooting]]
 - [[Updating]]
 
-Advanced History is currently in pre-release development. Features and stored configuration may change before version 1.0.0.
+Advanced History is available from the default HACS repository.

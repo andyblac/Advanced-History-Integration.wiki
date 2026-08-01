@@ -14,19 +14,11 @@ Statistics Graph Chart Card is a separate dependency and is not bundled with Adv
 
 Install **Statistics Graph Chart Card v3.32 or newer** from HACS. Confirm it appears under **Settings → Dashboards → Resources**.
 
-### 2. Add Advanced History as a custom repository
+### 2. Install Advanced History
 
 1. Open **HACS → Integrations**.
-2. Open the three-dot menu and select **Custom repositories**.
-3. Enter:
-
-   ```text
-   https://github.com/andyblac/Advanced-History-Integration
-   ```
-
-4. Select **Integration** as the category.
-5. Select **Add**.
-6. Search for **Advanced History** and install it.
+2. Search for **Advanced History**.
+3. Select it and choose **Download**.
 
 ### 3. Restart and configure
 
