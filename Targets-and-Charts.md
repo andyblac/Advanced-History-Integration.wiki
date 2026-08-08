@@ -50,6 +50,8 @@ Visibility is saved with the current chart, bookmarks, chart History, Undo and R
 
 Before a non-empty chart is cleared, it is saved to the chart History list. Removing the final target also resets the date selector to Today and disables comparison.
 
+If the chart is new or the loaded bookmark has unsaved changes, clearing every target first opens a confirmation dialog. You can create or update the bookmark before continuing, or clear the chart and discard those changes. See [[Bookmarks, History and Undo#unsaved-chart-changes]].
+
 ## Entity names and areas
 
 When multiple entities have the same friendly name, it can be difficult to tell them apart. Advanced History appends the entity's area name unless that area is already included in the friendly name.

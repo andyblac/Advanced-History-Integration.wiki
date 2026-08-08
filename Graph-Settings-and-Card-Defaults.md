@@ -4,7 +4,7 @@ Advanced History uses the visual editor supplied by Statistics Graph Chart Card.
 
 ## Edit the current chart
 
-Select the cog in the Advanced History header.
+Select the cog in the upper-right corner of the graph you want to edit. Numeric and state graphs each expose their own settings when both are displayed. No graph-settings cog is shown when the panel is empty; integration-wide defaults remain available from the integration configuration page.
 
 - The editor contains the entities currently resolved by the page.
 - A selected entity state or attribute appears as its own entity row. Multiple rows for the same entity can therefore be styled independently.

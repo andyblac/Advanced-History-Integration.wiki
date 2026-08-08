@@ -22,6 +22,17 @@ Use the actions in the Bookmarks dialog to restore or delete saved items. When y
 
 The **Save current** action remains available, so you can save the changed chart as a separate bookmark instead. Clearing all bookmarks affects the current user's bookmark library.
 
+## Unsaved chart changes
+
+Advanced History protects unsaved work before an entire chart is cleared:
+
+- A new chart offers **Create bookmark** or **Clear**.
+- A changed bookmark offers **Save** or **Clear**.
+- Loading a bookmark while a new chart is open offers **Create bookmark** or **Don't save**.
+- Loading another bookmark while the current bookmark has unsaved changes offers **Save** or **Don't save**.
+
+These actions use Home Assistant's native confirmation dialog. **Clear** and **Don't save** are destructive actions because they discard the current unsaved changes. An unchanged loaded bookmark can be cleared or replaced without an additional warning.
+
 ## Shareable chart links
 
 Open **Bookmarks** and select **Copy share link** to copy a link for the chart currently displayed. You do not need to save the chart as a bookmark first.
