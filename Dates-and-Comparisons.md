@@ -20,6 +20,16 @@ Selecting **Today**, **Yesterday**, or a calendar date resets an existing time w
 
 Day views include a clock control beside the date. Select it to choose the start and end time shown by the graphs. The selected window can cross midnight, and the left and right arrows move the complete window across the correct date boundary.
 
+The **1H**, **2H**, **4H**, **8H**, **12H**, and **24H** shortcuts select a rolling period ending at the current time. While a shortcut is active, the time window and graph data advance automatically each minute. Rolling ranges are stored independently with each panel and are restored with saved panels and bookmarks.
+
+![Time-range picker with rolling period shortcuts](images/day-time-range.png)
+
+![Rolling one-hour range with previous-period comparison](images/rolling-time-range-comparison.png)
+
+Preset, start-time, end-time, and Reset changes are previewed on the chart while the dialog remains open. Choose **Select** to keep the preview. **Cancel**, Escape, or selecting outside the dialog restores the previous range without adding the preview to Undo or chart History.
+
+Selecting a manually edited start or end time creates a fixed range. Selecting a calendar date or using the date-navigation arrows also leaves rolling mode.
+
 Select **Reset** in the time dialog to return to **00:00 – 23:59**. Moving from a day view to a week, month, year, rolling, or custom multi-day range also removes the time window. Clearing the chart resets the selector to the full current day.
 
 For the current day, numeric and state graphs stop at the current time even when the selected window extends into the future.
