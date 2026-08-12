@@ -72,7 +72,7 @@ See [[Large-Range Detail]] for the threshold and grouping controls.
 Advanced History can generate a diagnostic report for the chart currently displayed:
 
 1. Select the cog in the header of the graph you want to diagnose.
-2. Select **Diagnostics** in the Graph settings footer.
+2. Select **Diagnostics** in the Graph settings header.
 3. Review the JSON preview.
 4. Select **Copy diagnostics** and paste it into the GitHub issue inside a JSON code block.
 

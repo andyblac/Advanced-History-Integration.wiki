@@ -8,7 +8,7 @@ Select the cog in the upper-right corner of the graph you want to edit. Numeric 
 
 - The editor contains the entities currently resolved by the page.
 - A selected entity state or attribute appears as its own entity row. Multiple rows for the same entity can therefore be styled independently.
-- Select **Show code editor** in the editor header to edit the complete current-chart configuration as YAML. Select **Show visual editor** to switch back without losing valid draft changes.
+- Select **Show code editor** in the editor footer to edit the complete current-chart configuration as YAML. Select **Show visual editor** to switch back without losing valid draft changes.
 - Invalid YAML, or YAML whose root is not a mapping, cannot be saved.
 - Saving stores the result only in the current chart.
 - Changes are included in Undo/Redo, Bookmarks, and chart History.
@@ -17,7 +17,7 @@ Select the cog in the upper-right corner of the graph you want to edit. Numeric 
 
 If a current-chart option is removed, Advanced History falls back to the corresponding Card Default. If no integration default exists, Statistics Graph Chart Card uses its built-in default.
 
-The editor footer also provides **Diagnostics**. This opens a privacy-safe JSON preview for reporting problems with the current chart. See [[Troubleshooting#privacy-safe-diagnostics]].
+The editor header also provides **Diagnostics**. This opens a privacy-safe JSON preview for reporting problems with the current chart. See [[Troubleshooting#privacy-safe-diagnostics]].
 
 ## Edit Card Defaults
 
