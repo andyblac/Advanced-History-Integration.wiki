@@ -20,6 +20,7 @@ From left to right, the panel header provides:
 
 | Control | Purpose |
 | --- | --- |
+| **Add panel** | Add an independent chart panel on desktop. |
 | **Bookmarks** | Open saved, reusable chart snapshots. |
 | **History** | Open recently cleared or replaced charts. |
 | **Undo** | Restore the previous incremental chart state. |
@@ -28,9 +29,15 @@ From left to right, the panel header provides:
 
 Each displayed graph has its own settings cog in the graph header. Select it to edit that graph using visual or YAML mode. No settings cog is shown when the panel is empty. Graph settings are available only to Home Assistant administrators.
 
+## Multiple panels
+
+On desktop, select **Add panel** in the header to open another chart tab. Each panel has its own targets, date and time range, comparison settings, loaded bookmark, graph settings, and Undo/Redo stacks. Tabs are restored after a reload or restart.
+
+Chart History and Bookmarks remain shared, so they can be opened from any panel. Closing a panel clears that panel using the same unsaved-changes protection as **Remove all selections**, then removes its tab. Multiple panels are hidden on mobile. See [[Multiple Panels]].
+
 ## Date control
 
-The floating control at the bottom uses Home Assistant's Energy period selector. Select its date label to choose a preset or custom range. The arrows move backward and forward by the current range.
+The floating control at the bottom uses Home Assistant's Energy period selector. Select its date label to choose a preset or custom range. The arrows move backward and forward by the current range. Day views also show a time control for limiting the visible hours.
 
 When the last target is removed, the period returns to **Today** and comparison is cleared. The chart that was active before clearing remains available in History. If the current chart has unsaved work, Advanced History first offers to save it or create a bookmark before clearing.
 

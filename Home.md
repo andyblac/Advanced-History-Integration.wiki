@@ -12,6 +12,7 @@ It is designed for quickly selecting areas, devices, entities and individual ent
 2. [[Getting Started]]
 3. [[Targets and Charts]]
 4. [[Dates and Comparisons]]
+5. [[Multiple Panels]]
 
 ## Customize and save
 

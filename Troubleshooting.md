@@ -49,11 +49,11 @@ Open the **More-Info** service configuration and disable **Use Statistics Graph 
 - Reopen **Bookmarks** to refresh the server copy.
 - Check the browser console for a bookmark synchronization warning.
 
-Chart History and Undo/Redo are intentionally browser-local.
+Chart History, desktop panel tabs, and Undo/Redo are intentionally browser-local. Chart History is shared by the panels in that browser; each panel has its own Undo/Redo stacks.
 
 ## A saved date range is not restored
 
-Wait for the Energy controls and saved-range loading banner to complete. The stored start date, end date, and comparison mode should be applied together.
+Wait for the Energy controls and saved-range loading banner to complete. The stored dates, day time range, comparison period, and comparison count should be applied together.
 
 If the selector is blank after returning from another dashboard, hard-refresh once and confirm that the current release is installed.
 

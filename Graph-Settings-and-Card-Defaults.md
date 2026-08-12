@@ -13,6 +13,7 @@ Select the cog in the upper-right corner of the graph you want to edit. Numeric 
 - Saving stores the result only in the current chart.
 - Changes are included in Undo/Redo, Bookmarks, and chart History.
 - Current-chart changes do not alter integration-wide defaults.
+- Comparison presentation settings edited on an entity, such as opacity, fill, line style and visibility, are retained. Differently styled comparison rows remain independent.
 
 If a current-chart option is removed, Advanced History falls back to the corresponding Card Default. If no integration default exists, Statistics Graph Chart Card uses its built-in default.
 
@@ -91,5 +92,6 @@ The automatic option is visible in the current chart's visual and code editors. 
 - `energy_date_sync: true` is enforced because both generated graphs must follow the shared Energy selector.
 - `height` is managed through **Graph height**.
 - `hours_to_show` is managed through **Default hours**.
+- Comparison `period` and `periods_back` values follow the comparison banner. Sequential layout for a day time-range comparison is also managed automatically. Other comparison styling remains editable in the graph editor.
 
 Other options are passed through without being silently forced. Boolean options can be set to `false` explicitly.

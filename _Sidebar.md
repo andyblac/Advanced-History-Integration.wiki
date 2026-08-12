@@ -5,6 +5,7 @@
 - [[Getting Started]]
 - [[Targets and Charts]]
 - [[Dates and Comparisons]]
+- [[Multiple Panels]]
 - [[Large-Range Detail]]
 - [[Graph Settings and Card Defaults]]
 - [[More Info Graphs]]
