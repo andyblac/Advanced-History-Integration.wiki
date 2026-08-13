@@ -27,6 +27,10 @@ The loaded Advanced History frontend version is written to the browser console.
 
 Reload the page after Home Assistant has fully started. If it continues, check the browser console and Home Assistant logs for an Advanced History error.
 
+## Add panel reports a card version requirement
+
+Multiple panels require **Statistics Graph Chart Card v4.02 or newer** because each panel needs its own Energy Date Sync collection. Update the card through HACS, then hard-refresh the browser. Single-panel use remains available with supported older card versions.
+
 ## The More Info replacement is not shown
 
 - Confirm a separate **More-Info** service appears under **Settings → Devices & services → Advanced History**.
@@ -49,7 +53,7 @@ Open the **More-Info** service configuration and disable **Use Statistics Graph 
 - Reopen **Bookmarks** to refresh the server copy.
 - Check the browser console for a bookmark synchronization warning.
 
-Chart History, desktop panel tabs, and Undo/Redo are intentionally browser-local. Chart History is shared by the panels in that browser; each panel has its own Undo/Redo stacks.
+Chart History, desktop panel tabs, and Undo/Redo are intentionally browser-local and do not follow the user to another browser or device. Chart History is shared by the panels in that browser; each panel has its own Undo/Redo stacks. Use Bookmarks for charts that need to be available across devices.
 
 ## A saved date range is not restored
 

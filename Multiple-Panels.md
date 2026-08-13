@@ -2,6 +2,8 @@
 
 Advanced History supports multiple independent chart panels on desktop.
 
+Multiple panels require **Statistics Graph Chart Card v4.02 or newer**. Single-panel use remains available with supported older card versions. If the installed card does not support multiple panels, selecting **Add panel** shows a Home Assistant notification explaining the version requirement.
+
 ## Add and switch panels
 
 Select the **Add panel** button in the header to create a new tab. Select a tab name to switch panels. Double-click a tab name to rename it, or drag a tab horizontally to rearrange the tab order.
@@ -23,6 +25,8 @@ Each panel keeps its own:
 - Undo and Redo stacks.
 
 Panel tabs and their current charts are stored automatically in the browser. They are restored after leaving and returning to Advanced History, a page reload, a forced refresh, or a Home Assistant restart. There is no separate **Save panel** action.
+
+Panel tabs are browser-local. They do not follow your Home Assistant user to another browser or device. Use Bookmarks for charts that you want to access elsewhere.
 
 This automatic restore applies only while the tab remains open in Advanced History. **Closing a tab removes that panel and it cannot later be restored as a panel.** Save the chart as a **Bookmark** before closing the tab if you want to reopen it later. Bookmarks store the chart rather than the panel tab itself, so the bookmark can be opened in any current or newly created panel.
 
