@@ -8,6 +8,7 @@ Open **Settings → Devices & services → Advanced History**. The integration h
 | --- | --- |
 | **Panel title** | Text displayed in the sidebar and panel header. |
 | **Sidebar icon** | Material Design icon used for the sidebar item. |
+| **Maximum tabs** | Maximum number of independent desktop panels that can be open. The default is 10. |
 | **Maximum entities** | Safety limit for entities resolved from selected targets. |
 | **Automatic detail for large date ranges** | Uses automatic grouping for long ranges and provides an option to show finer detail. |
 | **Automatic detail threshold (days)** | Minimum range length that activates Automatic/Fine detail controls. The default is 31 days. |

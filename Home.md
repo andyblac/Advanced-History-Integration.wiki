@@ -21,6 +21,17 @@ It is designed for quickly selecting areas, devices, entities and individual ent
 - [[Bookmarks History and Undo]]
 - [[Configuration Reference]]
 
+## Desktop / tablet only
+
+The following editing features are available on wider desktop and tablet layouts:
+
+- Multiple independent panels, including adding, closing, renaming and rearranging tabs.
+- Selecting and editing targets on the secondary **Y2** axis.
+
+Mobile uses a single-panel layout and does not show the Y2 target picker. Bookmarks containing Y2 targets can still be opened and viewed on mobile; the Y2 targets simply cannot be edited there.
+
+These features follow the available screen width, not the physical device type.
+
 ## Card integrations
 
 - [[Advanced History API]] — open a custom card's current chart in Advanced History.

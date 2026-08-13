@@ -4,11 +4,13 @@ Advanced History supports multiple independent chart panels on desktop.
 
 ## Add and switch panels
 
-Select the **Add panel** button in the header to create a new tab. Select a tab name to switch panels.
+Select the **Add panel** button in the header to create a new tab. Select a tab name to switch panels. Double-click a tab name to rename it, or drag a tab horizontally to rearrange the tab order.
 
 The **Maximum tabs** setting in Advanced History’s configuration controls how many desktop tabs can be open at once. It defaults to 10.
 
 The tab strip uses all space available between the panel title and header actions. When the tabs no longer fit, left and right controls appear and scroll to complete tab boundaries. A newly added or selected tab is automatically brought fully into view.
+
+![Multiple renamed panels with an independent rolling comparison chart](images/y1-y2-rolling-comparison.png)
 
 Each panel keeps its own:
 
@@ -20,20 +22,24 @@ Each panel keeps its own:
 - automatic or fine-detail state;
 - Undo and Redo stacks.
 
-Panel tabs and their current charts are stored in the browser and restored after a page reload, forced refresh, or Home Assistant restart.
+Panel tabs and their current charts are stored automatically in the browser. They are restored after leaving and returning to Advanced History, a page reload, a forced refresh, or a Home Assistant restart. There is no separate **Save panel** action.
+
+This automatic restore applies only while the tab remains open in Advanced History. **Closing a tab removes that panel and it cannot later be restored as a panel.** Save the chart as a **Bookmark** before closing the tab if you want to reopen it later. Bookmarks store the chart rather than the panel tab itself, so the bookmark can be opened in any current or newly created panel.
 
 ## Close a panel
 
 Select the close button in a tab to clear and remove that panel. If it contains a new unsaved chart or changes to a loaded bookmark, the normal unsaved-changes dialog appears first. Closing the dialog leaves the panel open; saving or clearing completes the close.
 
+Closing a panel is permanent. The automatic panel restore does not recreate tabs that you deliberately close.
+
 At least one panel remains available. A newly created panel receives a new identity and starts with an empty chart and empty Undo/Redo stacks.
 
 ## Shared features
 
-Bookmarks are synchronized per Home Assistant user and can be opened in any panel.
+Bookmarks are synchronized per Home Assistant user and can be opened in any panel. Published bookmarks are available from the shared library, while administrators can also browse every user's bookmark library.
 
 Chart History remains one browser-local list shared by all panels. Clearing or replacing a chart from any panel adds it to that shared list. Undo and Redo are different: their stacks belong only to the panel where the changes were made.
 
-## Mobile behavior
+## Desktop / tablet only
 
-Multiple panel tabs are available only on desktop widths. On mobile, Advanced History uses the normal single-panel layout.
+Multiple panel tabs are available on wider desktop and tablet layouts. On mobile widths, Advanced History uses the normal single-panel layout. Availability follows the screen width, not the physical device type.

@@ -17,6 +17,8 @@ Bookmarks are named, reusable chart snapshots. A bookmark stores:
 
 Bookmarks are stored by Home Assistant user and synchronized through Home Assistant. The same user can therefore access them from different browsers or devices.
 
+The Bookmarks dialog separates **My bookmarks** from **Shared** bookmarks. Home Assistant administrators can also open a tab for each user with saved bookmarks. Administrators have full access to these libraries and can use the people icon beside any bookmark to make it visible to everyone or return it to its owner's private library. Published bookmarks appear read-only in the **Shared** tab for other users.
+
 If server synchronization is temporarily unavailable, the bookmark remains cached on the current device and synchronization is retried later.
 
 Use the actions in the Bookmarks dialog to restore or delete saved items. When you load a bookmark and then change its targets, selected attributes, date or time range, comparison, visibility, or graph settings, an **Update** icon appears beside that bookmark's delete icon. Select it to replace the saved bookmark with the current chart.
@@ -52,7 +54,7 @@ Opening the link loads that snapshot as the current Advanced History chart. It d
 
 Shared links do not contain history values or bookmark libraries. They do contain encoded entity, area or device identifiers needed to restore the selection, so only share them with trusted users who already have appropriate access to the Home Assistant instance.
 
-![Bookmarks and the Copy share link action](images/bookmarks-share-links.jpeg)
+![Bookmarks with personal, shared and administrator user libraries](images/bookmarks-shared-libraries.png)
 
 ## Chart History
 

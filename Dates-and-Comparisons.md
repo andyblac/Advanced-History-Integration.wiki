@@ -24,7 +24,7 @@ The **1H**, **2H**, **4H**, **8H**, **12H**, and **24H** shortcuts select a roll
 
 ![Time-range picker with rolling period shortcuts](images/day-time-range.png)
 
-![Rolling one-hour range with previous-period comparison](images/rolling-time-range-comparison.png)
+![Rolling two-hour range with two sequential previous-period comparisons](images/y1-y2-rolling-comparison.png)
 
 Preset, start-time, end-time, and Reset changes are previewed on the chart while the dialog remains open. Choose **Select** to keep the preview. **Cancel**, Escape, or selecting outside the dialog restores the previous range without adding the preview to Undo or chart History.
 

@@ -10,6 +10,14 @@ Advanced History uses Home Assistant's native target picker and supports:
 
 You can combine target types and select more than one target at a time. Duplicate resolved entities are automatically removed.
 
+## Primary and secondary axes
+
+On wider desktop and tablet layouts, the target area is divided into **Y1 Primary axis** and **Y2 Secondary axis** pickers. Add targets on the left for the normal Y1 scale, or on the right for an independent Y2 scale. Y1 uses Home Assistant's native success colour and Y2 uses the active theme's primary colour, making the target chips and graph axes easy to distinguish. If only Y1 is in use, its target area expands across the available width.
+
+Y2 selection is available only at those wider screen widths. A bookmark containing Y2 targets can still be opened and viewed on mobile, but its secondary-axis targets cannot be edited there.
+
+![A rolling comparison chart using independent Y1 and Y2 target axes](images/y1-y2-rolling-comparison.png)
+
 ## Selecting entity attributes
 
 An explicitly selected entity chip has a tune button beside it when the entity offers more than one selectable value. Select this button to choose which values from that entity are graphed:

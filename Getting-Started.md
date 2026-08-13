@@ -31,9 +31,9 @@ Each displayed graph has its own settings cog in the graph header. Select it to 
 
 ## Multiple panels
 
-On desktop, select **Add panel** in the header to open another chart tab. Each panel has its own targets, date and time range, comparison settings, loaded bookmark, graph settings, and Undo/Redo stacks. Tabs are restored after a reload or restart.
+On desktop, select **Add panel** in the header to open another chart tab. Each panel has its own targets, date and time range, comparison settings, loaded bookmark, graph settings, and Undo/Redo stacks. Open tabs are saved automatically in the browser and restored after leaving the page, a reload, or a Home Assistant restart.
 
-Chart History and Bookmarks remain shared, so they can be opened from any panel. Closing a panel clears that panel using the same unsaved-changes protection as **Remove all selections**, then removes its tab. Multiple panels are hidden on mobile. See [[Multiple Panels]].
+Chart History and Bookmarks remain shared, so they can be opened from any panel. Closing a panel clears that panel using the same unsaved-changes protection as **Remove all selections**, then permanently removes its tab. Save the chart as a Bookmark first if you want to reopen it later. Multiple panels are hidden on mobile. See [[Multiple Panels]].
 
 ## Date control
 
