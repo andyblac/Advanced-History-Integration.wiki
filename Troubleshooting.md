@@ -27,6 +27,17 @@ The loaded Advanced History frontend version is written to the browser console.
 
 Reload the page after Home Assistant has fully started. If it continues, check the browser console and Home Assistant logs for an Advanced History error.
 
+## The date picker does not load
+
+Advanced History initializes its own Energy date-selection collection. Configuring the Home Assistant Energy dashboard or adding an `energy-date-selection` card to another dashboard is not required.
+
+If the date picker remains unavailable:
+
+1. Confirm Advanced History **v2.0.0-beta.7 or newer** is installed.
+2. Hard-refresh the browser after updating.
+3. Check the browser console for **Advanced History: Energy date selector failed to load** or an Energy collection warning.
+4. Include those messages and a privacy-safe diagnostic report when opening an issue.
+
 ## Add panel reports a card version requirement
 
 Multiple panels require **Statistics Graph Chart Card v4.02 or newer** because each panel needs its own Energy Date Sync collection. Update the card through HACS, then hard-refresh the browser. Single-panel use remains available with supported older card versions.

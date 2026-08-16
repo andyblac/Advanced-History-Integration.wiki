@@ -39,6 +39,8 @@ Chart History and Bookmarks remain shared, so they can be opened from any panel.
 
 The floating control at the bottom uses Home Assistant's Energy period selector. Select its date label to choose a preset or custom range. The arrows move backward and forward by the current range. Day views also show a time control for limiting the visible hours.
 
+This selector is initialized by Advanced History itself. It works even when the Home Assistant Energy dashboard has not been configured and no Energy date-selection card exists on another dashboard.
+
 When the last target is removed, the period returns to **Today** and comparison is cleared. The chart that was active before clearing remains available in History. If the current chart has unsaved work, Advanced History first offers to save it or create a bookmark before clearing.
 
 ## Current chart versus defaults

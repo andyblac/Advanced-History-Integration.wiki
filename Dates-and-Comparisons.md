@@ -2,6 +2,8 @@
 
 Advanced History uses Home Assistant's Energy date-selection and comparison controls so date behavior remains familiar and localized.
 
+Advanced History initializes its own date-selection collection. The Home Assistant Energy dashboard does not need to be configured, and an `energy-date-selection` card does not need to exist on another dashboard.
+
 ## Select a period
 
 Select the date label in the floating footer to choose a common range or a custom start and end date. Supported native choices can include:
