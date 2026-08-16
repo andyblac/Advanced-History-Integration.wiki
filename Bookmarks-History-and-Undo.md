@@ -17,11 +17,17 @@ Bookmarks are named, reusable chart snapshots. A bookmark stores:
 
 Bookmarks are stored by Home Assistant user and synchronized through Home Assistant. The same user can therefore access them from different browsers or devices.
 
-The Bookmarks dialog separates **My bookmarks** from **Shared** bookmarks. Home Assistant administrators can also open a tab for each user with saved bookmarks. Administrators have full access to these libraries and can use the people icon beside any bookmark to make it visible to everyone or return it to its owner's private library. Published bookmarks appear read-only in the **Shared** tab for other users.
+The Bookmarks dialog separates **My bookmarks** from **Shared** bookmarks. Home Assistant administrators can also open a tab for each user with saved bookmarks. Administrators have full access to these libraries and can use the people icon beside any bookmark to make it visible to everyone or return it to its owner's private library.
+
+A published bookmark remains owned by the Home Assistant user who created it. Its owner can edit the chart and update the bookmark normally. Other users receive a read-only live alias in the **Shared** tab: they can view it but cannot open its graph-settings editor or update the owner's bookmark. Use **Save current** to make a separate, editable bookmark in your own library.
+
+Shared aliases refresh from the owner's authoritative bookmark when they are opened, when their panel is activated, and when Advanced History or the browser tab becomes active again. Changes made by the owner therefore appear without creating and redistributing a new bookmark. This differs from a shareable chart link, which is a fixed snapshot.
 
 If server synchronization is temporarily unavailable, the bookmark remains cached on the current device and synchronization is retried later.
 
-Use the actions in the Bookmarks dialog to restore or delete saved items. When you load a bookmark and then change its targets, selected attributes, date or time range, comparison, visibility, or graph settings, an **Update** icon appears beside that bookmark's delete icon. Select it to replace the saved bookmark with the current chart.
+Use the actions in the Bookmarks dialog to restore or delete saved items. Deleting a published bookmark also removes its entry from **Shared**; clearing your bookmark library removes all shares owned by that library. A user who still has a deleted or unpublished alias open keeps the last rendered chart in read-only mode and is told that the shared chart is no longer available when it next refreshes.
+
+When you load one of your own bookmarks and then change its targets, selected attributes, date or time range, comparison, visibility, or graph settings, an **Update** icon appears beside that bookmark's delete icon. Select it to replace the saved bookmark with the current chart.
 
 The **Save current** action remains available, so you can save the changed chart as a separate bookmark instead. Clearing all bookmarks affects the current user's bookmark library.
 

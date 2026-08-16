@@ -27,7 +27,7 @@ From left to right, the panel header provides:
 | **Redo** | Reapply the most recently undone state. |
 | **Remove all selections** | Archive the current chart, then clear every target. |
 
-Each displayed graph has its own settings cog in the graph header. Select it to edit that graph using visual or YAML mode. No settings cog is shown when the panel is empty. Graph settings are available only to Home Assistant administrators.
+Each displayed graph has its own settings cog in the graph header. Select it to edit that graph using visual or YAML mode. No settings cog is shown when the panel is empty. Every user can edit their own current charts and bookmarks; the cog is hidden for a read-only shared bookmark owned by another user.
 
 ## Multiple panels
 

@@ -20,7 +20,7 @@ Selecting **Today**, **Yesterday**, or a calendar date resets an existing time w
 
 Day views include a clock control beside the date. Select it to choose the start and end time shown by the graphs. The selected window can cross midnight, and the left and right arrows move the complete window across the correct date boundary.
 
-The **1H**, **2H**, **4H**, **8H**, **12H**, and **24H** shortcuts select a rolling period ending at the current time. While a shortcut is active, the time window and graph data advance automatically each minute. Rolling ranges are stored independently with each panel and are restored with saved panels and bookmarks.
+The **1H**, **2H**, **4H**, **8H**, **12H**, and **24H** shortcuts select a rolling period ending at the current time. While a shortcut is active, the time window and graph data advance automatically each minute. Rolling ranges are stored independently with each panel and are restored with saved panels and bookmarks. Switching panels, leaving Advanced History and returning, reloading a bookmark, or selecting **Now** recalculates the range against the live current time rather than restoring a stale clock value.
 
 ![Time-range picker with rolling period shortcuts](images/day-time-range.png)
 
@@ -40,8 +40,8 @@ Open the footer menu and enable **Compare**. The comparison banner provides choi
 
 | Selected range | Comparison choices |
 | --- | --- |
-| Day | Previous period, Previous week, Previous year |
-| Day with a time range | Previous period, Previous day, Previous week, Previous year |
+| Day | Previous period, Previous week, Previous month, Previous year |
+| Day with a time range | Previous period, Previous day, Previous week, Previous month, Previous year |
 | Week | Previous period, Previous month, Previous year |
 | Month | Previous period, Previous year |
 | Year | Previous period |
@@ -51,7 +51,11 @@ When only **Previous period** applies, the comparison-period menu is hidden. Cha
 
 The number beside the comparison choice selects how many earlier periods are drawn, from 1 to 10. Numeric and state-history charts both support the selected comparison. Disable Compare from the footer menu to return to a single period.
 
-For a day time range, **Previous period** places each earlier time slot sequentially before the selected slot. For example, comparing **06:00 – 08:00** with four previous periods draws **22:00 – 00:00**, **00:00 – 02:00**, **02:00 – 04:00**, **04:00 – 06:00**, then the selected **06:00 – 08:00** range. The comparison banner reports the selected range and the complete comparison range. **Previous day**, **Previous week**, and **Previous year** compare the selected time range with the same hours in the earlier period.
+The comparison banner names every period represented by the comparison lines. Its labels adapt to the selected range: for example, a month view uses compact month-and-year labels, while a day or time-range view identifies each individual date or time slot. The banner does not describe the periods as one continuous range when only discrete days, weeks, months, or years are being compared.
+
+When Y2 targets are present, use the comparison button beside the Y2 heading to include or exclude the entire secondary axis from comparison. Excluding Y2 leaves its current-period lines visible while Y1 continues to use the selected comparison and count.
+
+For a day time range, **Previous period** places each earlier time slot sequentially before the selected slot. For example, comparing **06:00 – 08:00** with four previous periods draws **22:00 – 00:00**, **00:00 – 02:00**, **02:00 – 04:00**, **04:00 – 06:00**, then the selected **06:00 – 08:00** range. The comparison banner names each earlier time slot. **Previous day**, **Previous week**, **Previous month**, and **Previous year** compare the selected time range with the same hours in each earlier period.
 
 ## Saved date ranges
 

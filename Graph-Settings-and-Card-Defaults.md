@@ -1,10 +1,12 @@
 # Graph Settings and Card Defaults
 
-Advanced History uses the visual editor supplied by Statistics Graph Chart Card. There are separate editors for the current chart, panel defaults and More Info defaults.
+Advanced History uses the visual editor supplied by Statistics Graph Chart Card. Numeric and state-timeline options are stored separately at each applicable scope: the current chart, panel defaults and More Info defaults.
 
 ## Edit the current chart
 
 Select the cog in the upper-right corner of the graph you want to edit. Numeric and state graphs each expose their own settings when both are displayed. No graph-settings cog is shown when the panel is empty; integration-wide defaults remain available from the integration configuration page.
+
+Every Home Assistant user can edit a chart they created or one of their own loaded bookmarks. A shared bookmark owned by another user is a read-only live alias, so its settings cog is hidden. Save it as a bookmark in **My bookmarks** if you need an independently editable copy.
 
 - The editor contains the entities currently resolved by the page.
 - A selected entity state or attribute appears as its own entity row. Multiple rows for the same entity can therefore be styled independently.
@@ -24,33 +26,43 @@ The editor header also provides **Diagnostics**. This opens a privacy-safe JSON 
 1. Open **Settings → Devices & services**.
 2. Select **Advanced History**.
 3. Select **Configure**.
-4. Find **Card Defaults**.
+4. Find **Numeric chart options** or **State chart options**.
 
-Card Defaults can be edited directly as YAML or through **Open visual editor**. Saving the visual editor updates the YAML field immediately for review. Submit the config flow to keep the changes; canceling the config flow discards the draft.
+Each set of defaults can be edited directly as YAML or through **Open visual editor**. Numeric-only controls are kept out of the state editor, and state-timeline-only controls are kept out of the numeric editor. Saving the visual editor updates its YAML field immediately for review. Submit the config flow to keep the changes; canceling the config flow discards the draft.
 
-Explicitly configured values are preserved across updates. New default keys introduced by Advanced History are merged automatically into existing Card Defaults without replacing those values.
+The visual editor preserves supported values including explicit `false` options and numeric values such as `x_axis_font_size`. The code editor remains available for any option supported by Statistics Graph Chart Card.
+
+Explicitly configured values are preserved across updates. New default keys introduced by Advanced History are merged automatically into the applicable chart options without replacing those values. Older combined Card Defaults are migrated into separate numeric and state configurations, retaining the settings supported by each chart type.
 
 ## Edit More Info Card Defaults
 
 1. Open **Settings → Devices & services → Advanced History**.
 2. Select the cog beside **More-Info**.
-3. Find **More Info Card Defaults**.
+3. Find **Numeric chart options** or **State chart options**.
 
 These settings apply only inside entity More Info dialogs. They do not change the sidebar panel defaults or the current chart. See [[More Info Graphs]].
 
-As with the panel Card Defaults, explicitly configured values are preserved and newly introduced default keys are added automatically.
+As with the panel defaults, the two chart types are configured independently. Explicitly configured values are preserved and newly introduced default keys are added automatically.
+
+## Responsive graph height
+
+State-timeline charts always collapse to the minimum height required for their rendered rows, comparison rows, wrapped labels and x-axis. Their height is managed automatically and is not exposed as a state-chart override.
+
+Numeric panel charts default to `height: auto`, allowing them to use the available panel space while retaining enough room for the plot, header, controls and a wrapping legend. Numeric height remains editable in both **Numeric chart options** and the current numeric chart editor; set a pixel value when a fixed height is preferred.
+
+Existing installations retain an explicitly stored numeric `height` from earlier releases. To opt into responsive sizing, set `height: auto` or remove the explicit `height` entry so the current default is inherited.
 
 ## State timeline label size
 
 Both the panel and More Info defaults set `state_timeline_label_font_size: 14`. With Statistics Graph Chart Card v3.32 or newer, this controls both the state text drawn inside coloured State Timeline segments and the entity or attribute names shown beside the timeline rows.
 
-Both defaults also set `include_attribute_name: true`. Attribute series therefore include their attribute display name automatically, while graphs of entity states are unchanged. Set it to `false` in Card Defaults if you prefer the card's original entity-only labels.
+Both defaults also set `include_attribute_name: true`. Attribute series therefore include their attribute display name automatically, while graphs of entity states are unchanged. Set it to `false` in **State chart options** if you prefer the card's original entity-only labels.
 
 ## Edit an individual More Info graph
 
 Home Assistant administrators can select the cog beside **Show more** in an entity's More Info dialog to open the same visual/YAML editor for that entity alone.
 
-- Saving creates an entity-specific override on top of **More Info Card Defaults**.
+- Saving creates an entity-specific override on top of the applicable numeric or state **More Info** chart options.
 - The override is stored in Home Assistant and is available across devices.
 - Selecting **Reset** removes the entity override after confirmation and returns the graph to the global More Info defaults.
 - Other entities and the Advanced History panel are unaffected.
@@ -90,8 +102,11 @@ The automatic option is visible in the current chart's visual and code editors. 
 ## Options managed by the integration
 
 - `energy_date_sync: true` is enforced because both generated graphs must follow the shared Energy selector.
-- `height` is managed through **Graph height**.
-- `hours_to_show` is managed through **Default hours**.
+- `hours_to_show` follows the active date and time selection.
+- State-timeline `height`, `chart_mode`, raw grouping and point scaling are managed automatically to preserve every state transition.
+- Numeric `auto_scale_points` inherits its default from the panel-wide **Automatic detail** setting. An explicit numeric default or current-chart option takes precedence.
+- Saving `auto_scale_points`, `points_per_hour` or `group_by`, or enabling a PPH/Group By picker, opts that numeric chart out of Automatic/Fine detail and hides its detail banner. Select **Reset** in the chart editor to remove current-chart overrides and restore automatic control; manual Numeric chart options still take precedence.
+- Numeric `height` and `chart_mode` remain editable; numeric height defaults to `auto`.
 - Comparison `period` and `periods_back` values follow the comparison banner. Sequential layout for a day time-range comparison is also managed automatically. Other comparison styling remains editable in the graph editor.
 
 Other options are passed through without being silently forced. Boolean options can be set to `false` explicitly.

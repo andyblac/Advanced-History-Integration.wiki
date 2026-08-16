@@ -24,11 +24,12 @@ Open the cog beside **More-Info** to change these settings:
 | Setting | Description |
 | --- | --- |
 | **Use Statistics Graph in More Info** | Replaces the native History graph. Disable it to restore Home Assistant's graph. |
-| **Show chart calendar** | Displays Statistics Graph Chart Card's date controls. The initial range is the rolling last 24 hours. |
+| **Show chart calendar** | Makes the card's date picker the initial More Info picker mode. The initial range is the rolling last 24 hours. |
 | **Graph card module URL** | Optional explicit resource URL when automatic card detection fails. |
-| **More Info Card Defaults** | YAML defaults used only by graphs inside entity dialogs. |
+| **Numeric chart options** | YAML defaults used only by numeric graphs inside entity dialogs. |
+| **State chart options** | YAML defaults used only by state-timeline graphs inside entity dialogs. |
 
-Select **Open visual editor** below the YAML field to edit the More Info defaults using Statistics Graph Chart Card's editor. Saving the visual editor updates the YAML field for review; submit the config flow to keep the changes or cancel it to discard them.
+Select **Open visual editor** below either YAML field to edit those More Info defaults using Statistics Graph Chart Card's editor. Saving the visual editor updates that YAML field for review; submit the config flow to keep the changes or cancel it to discard them.
 
 ## Default behavior
 
@@ -59,7 +60,7 @@ Administrators can customise the More Info graph for an individual entity withou
 
 ![The per-entity More Info graph editor](images/more-info-entity-editor.png)
 
-The saved configuration is stored by Home Assistant and follows the entity across browsers and devices. It is merged on top of **More Info Card Defaults**, so options not customised for the entity continue to inherit the current defaults.
+The saved configuration is stored by Home Assistant and follows the entity across browsers and devices. It is merged on top of the applicable numeric or state **More Info** chart options, so settings not customised for the entity continue to inherit the current defaults.
 
 When a supported climate, humidifier or water-heater entity has multiple automatic attributes, each attribute appears as a separate entity row in the editor. Rows can be removed to select fewer attributes, and styling can be customised independently for each retained attribute. Saving preserves both the selected attributes and their per-attribute options for that entity.
 
@@ -67,7 +68,7 @@ The cog is shown only to Home Assistant administrators. The backend also require
 
 ### Reset an entity
 
-Open the entity editor and select **Reset** to remove that entity's saved graph settings. Confirm the warning dialog to restore **More Info Card Defaults** for the entity.
+Open the entity editor and select **Reset** to remove that entity's saved graph settings. Confirm the warning dialog to restore the applicable numeric or state **More Info** chart options for the entity.
 
 Resetting an entity does not change the global More Info defaults or settings saved for other entities.
 
@@ -77,7 +78,7 @@ The replacement uses Home Assistant theme variables so light, dark and custom th
 
 For state timelines, Advanced History supplies native state mappings for common Home Assistant domains, including binary sensors, calendars, climate entities, covers, locks, media players, switches, timers and water heaters. Explicit `state_map` entries are merged over the native mapping, so customised labels and colours take precedence. The legend uses the mapped active-state colour.
 
-The card-level axis and grid settings remain visible in the YAML defaults:
+Numeric and state-timeline defaults are stored in separate YAML fields. Shared presentation options can be configured in both fields, while mode-specific options remain with the applicable graph type. For example, the numeric defaults include:
 
 ```yaml
 auto_scale_points: true
@@ -93,11 +94,11 @@ date_picker_modes:
   - year
   - last_24h
 height: 240
+interval_picker_position: right
+show_date_picker: true
 show_legend: false
 show_now_line: false
 show_tooltip: true
-state_timeline_corner_radius: 0
-state_timeline_label_font_size: 14
 x_axis_color: var(--primary-text-color)
 x_axis_date_color: var(--primary-text-color)
 x_axis_font_size: 12
@@ -118,13 +119,33 @@ entities:
   smooth: true
 ```
 
-These listed options are visible configuration defaults, not hidden overrides. Explicit values saved in the More Info config flow are preserved. When an Advanced History update introduces a new default key, it is added automatically without replacing existing values.
+The state defaults contain the same applicable theme, axis, grid and entity presentation options, plus state-timeline settings such as:
+
+```yaml
+state_timeline_corner_radius: 0
+state_timeline_label_font_size: 14
+entities:
+  line_width: 1.5
+  show_extrema: never
+  show_fill: true
+  show_points: false
+  show_state: false
+  smooth: true
+```
+
+Advanced History enforces raw grouping, disables numeric point scaling and calculates the minimum required height for state timelines. Those managed values do not need to be added to the state defaults.
+
+These listed options are visible configuration defaults, not hidden overrides. Explicit values saved in either More Info field are preserved. When an Advanced History update introduces a new default key, it is added automatically without replacing existing values.
 
 Graph fill and tooltips are intentionally enabled by default even though they add detail beyond Home Assistant's native graph.
 
-## Calendar
+## Date and interval picker modes
 
-Enable **Show chart calendar** to add the card's built-in date picker to the More Info graph. New More-Info services open on the rolling **Last 24 hours** range and display **D**, **W**, **M**, **Y** and **24H** shortcuts.
+Enable **Show chart calendar** to make the card's built-in date picker the initial More Info mode. New More-Info services open on the rolling **Last 24 hours** range and display **D**, **W**, **M**, **Y** and **24H** shortcuts.
+
+The button beside the graph settings cog switches between the date picker and the interval picker. The two picker modes are mutually exclusive: date mode uses `show_date_picker: true` and `show_interval_picker: false`, while interval mode reverses those values. The interval controls appear on the right by default.
+
+When an administrator switches mode, Advanced History updates the More Info service's global numeric and state chart options, so the new mode becomes the default for every user. When a non-administrator switches mode, Advanced History stores a preference only for that Home Assistant user. That user can therefore choose a different mode without changing the administrator's global default.
 
 Existing More-Info services preserve their customised values. Missing default keys introduced by an Advanced History update are merged automatically, so the service does not need to be removed and re-added.
 
@@ -132,7 +153,7 @@ The Activity section below the graph follows the same selected date range. A day
 
 ![A More Info week range with the matching Activity entries](images/more-info-activity.png)
 
-The More Info calendar is independent from the floating Energy-style selector in the Advanced History sidebar panel.
+The More Info date and interval pickers are independent from the floating Energy-style selector in the Advanced History sidebar panel.
 
 ## Show more
 

@@ -86,7 +86,7 @@ Dashboard-only layout fields and properties managed by the panel itself are inte
 
 Advanced History keeps the handed-off Statistics Graph Chart Card as a single graph, preserving its compatible presentation settings while adding the larger workspace, target controls, Energy date picker and comparisons.
 
-For graph height, Advanced History uses whichever is larger: the originating card's `height` or the Graph height configured in the Advanced History config flow. A compact dashboard card therefore cannot make the full History view smaller than the user's configured default.
+For a handed-off numeric graph, Advanced History preserves the compatible `height` setting from the originating card. `height: auto` uses the responsive panel layout, while an explicit numeric height remains a fixed override. State-timeline height is calculated automatically from the rows and labels it renders.
 
 ### Complete Statistics Graph Chart Card helper
 
@@ -137,7 +137,7 @@ Rules for other cards:
 4. Do not pass its entity-row objects, colors, display settings or other options.
 5. Pass `period` only when the card knows its currently displayed start and end.
 
-Advanced History applies its own configured Card Defaults after receiving these entities.
+Advanced History applies its configured numeric or state chart options, as appropriate, after receiving these entities.
 
 ### Generic helper
 

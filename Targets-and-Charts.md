@@ -16,7 +16,9 @@ On wider desktop and tablet layouts, the target area is divided into **Y1 Primar
 
 Y2 selection is available only at those wider screen widths. A bookmark containing Y2 targets can still be opened and viewed on mobile, but its secondary-axis targets cannot be edited there.
 
-![A rolling comparison chart using independent Y1 and Y2 target axes](images/y1-y2-rolling-comparison.png)
+While comparison is enabled, the comparison button beside the Y2 heading controls whether secondary-axis targets also receive the selected comparison periods. Disable it to keep Y2 as current-period data while Y1 continues to show its comparisons. The choice is retained with the panel, bookmarks, chart History, Undo and Redo.
+
+![A period comparison chart using independent Y1 and Y2 target axes](images/y1-y2-period-comparison.png)
 
 ## Selecting entity attributes
 
@@ -71,11 +73,17 @@ Resolved entities are separated automatically:
 - Numeric entities appear in **Numeric history**.
 - Non-numeric entities appear in **State history** using a state timeline.
 
+When both graph types are present, those automatic headings identify each graph. A single graph omits the automatic heading unless `card_header` is explicitly configured. Numeric graphs respect an explicitly selected numeric `chart_mode`; state-history graphs remain locked to `state_timeline`.
+
 Both graphs follow the same Energy date range. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
 
 ![State-history timelines for several entity types](images/state-timeline.png)
 
-State-history graphs retain raw Recorder transitions instead of applying numeric point auto-scaling. Advanced History also supplies Home Assistant's native state mappings and colours for supported domains while preserving explicitly configured state-map entries.
+State-history graphs force `group_by: raw` and disable `auto_scale_points`. This retains every Recorder transition instead of aggregating or reducing the data, which could otherwise hide short events or make a state timeline misleading. These safeguards apply only to State history; numeric point scaling inherits its default from the panel's **Automatic detail** setting and can be explicitly overridden.
+
+Advanced History also supplies Home Assistant's native state mappings and colours for supported domains while preserving explicitly configured state-map entries.
+
+State timelines collapse to the minimum height needed by their rows, comparison rows, wrapped labels and x-axis. Numeric charts instead default to responsive `height: auto`; their height can still be overridden in Numeric chart options or the current chart editor. See [[Graph Settings and Card Defaults#responsive-graph-height]].
 
 For long periods, Advanced History can use Automatic detail to let the card choose an appropriate grouping, or Fine detail when a closer view is needed. See [[Large-Range Detail]].
 

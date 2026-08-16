@@ -55,6 +55,10 @@ Open the **More-Info** service configuration and disable **Use Statistics Graph 
 
 Chart History, desktop panel tabs, and Undo/Redo are intentionally browser-local and do not follow the user to another browser or device. Chart History is shared by the panels in that browser; each panel has its own Undo/Redo stacks. Use Bookmarks for charts that need to be available across devices.
 
+## A shared bookmark has not updated
+
+Shared bookmarks are read-only live aliases rather than continuously pushed views. Reopen the bookmark, activate its panel, return to Advanced History, or return to the browser tab to fetch the owner's latest version. If Advanced History reports that the shared chart is unavailable, its owner has unpublished or deleted the bookmark.
+
 ## A saved date range is not restored
 
 Wait for the Energy controls and saved-range loading banner to complete. The stored dates, day time range, comparison period, and comparison count should be applied together.

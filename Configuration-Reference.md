@@ -6,19 +6,15 @@ Open **Settings → Devices & services → Advanced History**. The integration h
 
 | Setting | Description |
 | --- | --- |
-| **Panel title** | Text displayed in the sidebar and panel header. |
 | **Sidebar icon** | Material Design icon used for the sidebar item. |
 | **Maximum tabs** | Maximum number of independent desktop panels that can be open. The default is 10. |
 | **Maximum entities** | Safety limit for entities resolved from selected targets. |
-| **Automatic detail for large date ranges** | Uses automatic grouping for long ranges and provides an option to show finer detail. |
+| **Automatic detail** | Sets the inherited automatic point-scaling default for numeric panel charts; explicit chart options can override it. Long ranges also receive an option to show finer detail. |
 | **Automatic detail threshold (days)** | Minimum range length that activates Automatic/Fine detail controls. The default is 31 days. |
-| **Default hours** | Initial graph duration before an Energy period is applied. |
-| **Graph height** | Height used for generated graph cards. |
 | **Include hidden entities** | Includes hidden registry entities when resolving area and device targets. |
-| **Open Show more in Advanced History** | Redirects an entity dialog's History link to Advanced History. |
 | **Graph card module URL** | Optional explicit resource URL when automatic card detection fails. |
-| **Card Defaults** | Statistics Graph Chart Card defaults applied to generated charts. Explicit values are preserved when new default keys are introduced. |
-| **Default comparison** | Configures disabled, Energy-controlled, previous-period, or previous-year behavior. |
+| **Numeric chart options** | Statistics Graph Chart Card defaults applied only to numeric panel charts. Numeric charts default to responsive `height: auto`, which can be replaced by an explicit height. |
+| **State chart options** | Defaults applied only to state-timeline panel charts. Raw grouping, point scaling, chart mode and minimum required height are managed automatically. |
 | **Administrators only** | Restricts the sidebar panel to administrator users. |
 
 See [[Large-Range Detail]] for mode behaviour, grouping and Card Defaults interaction.
@@ -28,9 +24,11 @@ See [[Large-Range Detail]] for mode behaviour, grouping and Card Defaults intera
 | Setting | Description |
 | --- | --- |
 | **Use Statistics Graph in More Info** | Replaces the native graph in entity More Info dialogs. |
-| **Show chart calendar** | Enables the card's built-in date picker, initially showing the rolling last 24 hours on new More-Info services. |
+| **Show chart calendar** | Makes the card's date picker the initial mode, showing the rolling last 24 hours on new More-Info services. Administrators can also change this global default from the picker-mode button in a More Info dialog. |
+| **Open Show more in Advanced History** | Redirects an entity dialog's History link to Advanced History. |
 | **Graph card module URL** | Optional explicit resource URL when automatic detection fails. |
-| **More Info Card Defaults** | Independent Statistics Graph Chart Card defaults for entity dialogs. Explicit values are preserved when new default keys are introduced. |
+| **Numeric chart options** | Independent defaults for numeric graphs in entity dialogs. |
+| **State chart options** | Independent defaults for state-timeline graphs in entity dialogs. |
 
 See [[More Info Graphs]] for setup, default YAML and restoration of the native graph.
 

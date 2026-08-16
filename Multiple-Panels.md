@@ -12,7 +12,7 @@ The **Maximum tabs** setting in Advanced History’s configuration controls how 
 
 The tab strip uses all space available between the panel title and header actions. When the tabs no longer fit, left and right controls appear and scroll to complete tab boundaries. A newly added or selected tab is automatically brought fully into view.
 
-![Multiple renamed panels with an independent rolling comparison chart](images/y1-y2-rolling-comparison.png)
+![Multiple renamed panels with independent Y1 and Y2 comparison targets](images/y1-y2-period-comparison.png)
 
 Each panel keeps its own:
 
@@ -40,7 +40,7 @@ At least one panel remains available. A newly created panel receives a new ident
 
 ## Shared features
 
-Bookmarks are synchronized per Home Assistant user and can be opened in any panel. Published bookmarks are available from the shared library, while administrators can also browse every user's bookmark library.
+Bookmarks are synchronized per Home Assistant user and can be opened in any panel. Published bookmarks are available as read-only live aliases in the shared library, while administrators can also browse every user's bookmark library. A loaded alias checks for the owner's latest version when its panel is activated or Advanced History becomes active again.
 
 Chart History remains one browser-local list shared by all panels. Clearing or replacing a chart from any panel adds it to that shared list. Undo and Redo are different: their stacks belong only to the panel where the changes were made.
 
