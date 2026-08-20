@@ -8,6 +8,12 @@
 
 Statistics Graph Chart Card is updated separately through HACS. Update it to the latest available version before updating Advanced History so all current graph options and editor features are available.
 
+## Updating from version 1.x to 2.0
+
+Advanced History migrates existing version 1.x configuration entries automatically. Existing chart defaults and explicit numeric graph heights are preserved. To use responsive numeric sizing, set `height: auto` or remove the explicit `height` entry from **Numeric chart options**.
+
+Statistics Graph Chart Card **v3.32 or newer** remains the minimum requirement. Update it to **v4.02 or newer** before using multiple Advanced History panels.
+
 ## Legacy beta configuration changes
 
 If YAML was saved while testing a beta release from before version 1.0.0, update these renamed keys manually:
