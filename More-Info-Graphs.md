@@ -149,7 +149,7 @@ When an administrator switches mode, Advanced History updates the More Info serv
 
 Existing More-Info services preserve their customised values. Missing default keys introduced by an Advanced History update are merged automatically, so the service does not need to be removed and re-added.
 
-The Activity section below the graph follows the same selected date range. A day, week, month, year, rolling 24-hour or custom calendar selection therefore updates both the History graph and Home Assistant's Activity entries.
+The Activity section below the graph follows the range selected by either picker. A day, week, month, year, rolling 24-hour, custom calendar or interval selection therefore updates both the History graph and Home Assistant's Activity entries.
 
 ![A More Info week range with the matching Activity entries](images/more-info-activity.png)
 
