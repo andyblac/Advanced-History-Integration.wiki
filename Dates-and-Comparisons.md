@@ -55,6 +55,8 @@ The number beside the comparison choice selects how many earlier periods are dra
 
 The comparison banner names every period represented by the comparison lines. Its labels adapt to the selected range: for example, a month view uses compact month-and-year labels, while a day or time-range view identifies each individual date or time slot. The banner does not describe the periods as one continuous range when only discrete days, weeks, months, or years are being compared.
 
+When a graph has a single visible Y1 series, Advanced History assigns distinct automatic colours to that series' comparison periods. This continues to work when other selected Y1 series are temporarily hidden. In a dual-axis chart, Y1 owns that comparison palette while it has a visible series; a single visible Y2 series uses it when every Y1 series is hidden.
+
 When Y2 targets are present, use the comparison button beside the Y2 heading to include or exclude the entire secondary axis from comparison. Excluding Y2 leaves its current-period lines visible while Y1 continues to use the selected comparison and count.
 
 For a day time range, **Previous period** places each earlier time slot sequentially before the selected slot. For example, comparing **06:00 – 08:00** with four previous periods draws **22:00 – 00:00**, **00:00 – 02:00**, **02:00 – 04:00**, **04:00 – 06:00**, then the selected **06:00 – 08:00** range. The comparison banner names each earlier time slot. **Previous day**, **Previous week**, **Previous month**, and **Previous year** compare the selected time range with the same hours in each earlier period.

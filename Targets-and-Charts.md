@@ -66,6 +66,8 @@ If the chart is new or the loaded bookmark has unsaved changes, clearing every t
 
 When multiple entities have the same friendly name, it can be difficult to tell them apart. Advanced History appends the entity's area name unless that area is already included in the friendly name.
 
+Enabled registry entities remain available in the target picker while their integration or device is temporarily unavailable, even when Home Assistant has no current state for them. Existing entity selections also remain visible if an entity has been renamed or removed, so they can be identified and removed deliberately instead of disappearing silently. An unavailable entity's target chip uses Home Assistant's unavailable colour.
+
 ## Numeric and state graphs
 
 Resolved entities are separated automatically:
@@ -73,7 +75,7 @@ Resolved entities are separated automatically:
 - Numeric entities appear in **Numeric history**.
 - Non-numeric entities appear in **State history** using a state timeline.
 
-When both graph types are present, those automatic headings identify each graph. A single graph omits the automatic heading unless `card_header` is explicitly configured. Numeric graphs respect an explicitly selected numeric `chart_mode`; state-history graphs remain locked to `state_timeline`.
+When both graph types are present, they are always rendered as separate graphs and those automatic headings identify each one. This also applies to a mixed Statistics Graph Chart Card opened through the Advanced History API. A single-type graph omits the automatic heading unless `card_header` is explicitly configured. Numeric graphs respect an explicitly selected numeric `chart_mode`; state-history graphs remain locked to `state_timeline`.
 
 Both graphs follow the same Energy date range. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
 
