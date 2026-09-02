@@ -47,6 +47,10 @@ When the last target is removed, the period returns to **Today** and comparison 
 
 The settings cog in each graph header edits only that graph in the current chart. Integration-wide defaults are managed from the integration config flow. See [[Graph Settings and Card Defaults]].
 
+## Add the current panel to a dashboard
+
+Open a graph's three-dot menu and select **Add current panel to dashboard** to export every graph in the active panel as ordinary Statistics Graph Chart Card dashboard cards. Home Assistant's native placement flow lets you choose an editable dashboard and view. See [[Add the Current Panel to a Dashboard]] for exported settings, synchronized card date pickers and the YAML fallback.
+
 ## Open a dashboard card in Advanced History
 
 Advanced History provides a browser API that compatible custom cards can use to open their current entities, settings and date range in the panel. Card authors can add this as an optional button without making Advanced History a required dependency.

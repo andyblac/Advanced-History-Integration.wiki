@@ -94,6 +94,7 @@ For an entity with several selected attributes, Advanced History stores explicit
 When no explicit aggregation has been configured, Advanced History uses Home Assistant entity metadata to choose a suitable fallback:
 
 - Numeric entities with `state_class: total` or `state_class: total_increasing` use `aggregate_func: last`.
+- Battery entities use `aggregate_func: last` and default to an upper bound of 100. When every series on an axis is a battery entity with that automatic bound, the bound is promoted to the axis so the scale ends at 100 without forcing a zero baseline.
 - Other numeric entities continue to use Statistics Graph Chart Card's normal aggregation default.
 - State-timeline entities are not given a numeric aggregation.
 

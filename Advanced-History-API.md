@@ -112,6 +112,25 @@ function openStatisticsCardInAdvancedHistory(card) {
 
 The property names holding the card's active start, end and comparison values depend on its implementation.
 
+## Open as a new panel
+
+By default, `openCard` replaces the active Advanced History chart. Pass `newPanel: true` to preserve the current panel session and append the handed-off chart as a new active panel. `panelName` optionally supplies its tab label and is limited to 40 characters:
+
+```js
+window.advancedHistory.openCard({
+  config: this._config,
+  period: {
+    start: this._start,
+    end: this._end,
+    compare: this._compare,
+  },
+  newPanel: true,
+  panelName: "Outdoor temperature",
+});
+```
+
+These options work with either the `config` or `entities` integration path. New-panel handoff requires Statistics Graph Chart Card v4.02 or newer. On an older supported card version, Advanced History opens the handoff in the current panel instead. If **Maximum tabs** has already been reached, the receiving panel displays a notification and does not replace an existing chart.
+
 ## Option B: Any other card
 
 Every other card must call the API with `entities`, not `config`:

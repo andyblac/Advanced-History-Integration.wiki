@@ -8,6 +8,7 @@
 - [[Multiple Panels]]
 - [[Large-Range Detail]]
 - [[Graph Settings and Card Defaults]]
+- [[Add the Current Panel to a Dashboard]]
 - [[More Info Graphs]]
 - [[Bookmarks History and Undo]]
 - [[Configuration Reference]]

@@ -68,8 +68,9 @@ History keeps up to ten charts that were active immediately before their targets
 
 - selecting **Remove all selections**;
 - removing the final target;
-- replacing the current chart through an entity-dialog **Show more** action;
 - another navigation action replacing a non-empty selection.
+
+The standard entity-dialog **Show more** action opens a separate panel and therefore does not replace or archive the chart in the previously active panel.
 
 History entries contain the same chart, target, attribute, date, time-range, and comparison information as bookmarks. History is browser-local and shared by all open Advanced History panels in that browser.
 

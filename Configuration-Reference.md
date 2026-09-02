@@ -25,7 +25,7 @@ See [[Large-Range Detail]] for mode behaviour, grouping and Card Defaults intera
 | --- | --- |
 | **Use Statistics Graph in More Info** | Replaces the native graph in entity More Info dialogs. |
 | **Show chart calendar** | Makes the card's date picker the initial mode, showing the rolling last 24 hours on new More-Info services. Administrators can also change this global default from the picker-mode button in a More Info dialog. |
-| **Open Show more in Advanced History** | Redirects an entity dialog's History link to Advanced History. |
+| **Open Show more in Advanced History** | Opens an entity dialog's History chart as a new Advanced History panel. Enabled by default. |
 | **Graph card module URL** | Optional explicit resource URL when automatic detection fails. |
 | **Numeric chart options** | Independent defaults for numeric graphs in entity dialogs. |
 | **State chart options** | Independent defaults for state-timeline graphs in entity dialogs. |
@@ -34,9 +34,11 @@ See [[More Info Graphs]] for setup, default YAML and restoration of the native g
 
 ## Show more redirection
 
-When **Open Show more in Advanced History** is enabled, selecting **Show more** in an entity's History dialog opens Advanced History with that entity as the only target.
+When **Open Show more in Advanced History** is enabled, selecting **Show more** in an entity's History dialog opens its current History chart as a new active Advanced History panel. The new tab uses the entity's friendly name and retains the More Info graph's entity rows and applicable settings. Existing Advanced History panels remain unchanged.
 
-If another chart is active, it is saved to chart History before its selections are replaced.
+The setting is enabled by default for new More-Info services. Updating to version 2.1.0 also enables it once for existing More-Info services; it can be disabled again in the service settings.
+
+Opening another chart requires an available panel slot. If the configured **Maximum tabs** has been reached, Advanced History displays a notification and leaves the existing panels unchanged. With a Statistics Graph Chart Card version that does not support multiple panels, the action falls back to opening the entity in the current panel.
 
 ## Graph card URL
 

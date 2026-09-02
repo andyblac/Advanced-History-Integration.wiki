@@ -25,6 +25,7 @@ Open the cog beside **More-Info** to change these settings:
 | --- | --- |
 | **Use Statistics Graph in More Info** | Replaces the native History graph. Disable it to restore Home Assistant's graph. |
 | **Show chart calendar** | Makes the card's date picker the initial More Info picker mode. The initial range is the rolling last 24 hours. |
+| **Open Show more in Advanced History** | Opens the More Info History chart as a new Advanced History panel. Enabled by default. |
 | **Graph card module URL** | Optional explicit resource URL when automatic card detection fails. |
 | **Numeric chart options** | YAML defaults used only by numeric graphs inside entity dialogs. |
 | **State chart options** | YAML defaults used only by state-timeline graphs inside entity dialogs. |
@@ -157,9 +158,11 @@ The More Info date and interval pickers are independent from the floating Energy
 
 ## Show more
 
-Replacing the graph does not change the separate **Open Show more in Advanced History** setting.
+Replacing the graph does not change the separate **Open Show more in Advanced History** setting. This setting is enabled by default.
 
-When that panel setting is enabled, selecting **Show more** still opens Advanced History with the dialog's entity as its only target. See [[Configuration Reference]].
+When it is enabled, selecting **Show more** opens the dialog's current History chart as a new active Advanced History panel named after the entity. Existing panel tabs are preserved. The handoff includes the graph's entity rows and applicable settings rather than replacing the chart in the panel you were already using.
+
+If the maximum number of panels is already open, Advanced History asks you to close a panel first. Older Statistics Graph Chart Card versions without multiple-panel support fall back to the current panel. See [[Configuration Reference]].
 
 ## Restoring the native graph
 
