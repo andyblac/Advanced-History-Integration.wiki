@@ -5,7 +5,7 @@ Open the floating period selector's three-dot menu to add the active chart to a 
 - **Add current panel to dashboard** creates one interactive Advanced History card containing the complete panel.
 - **Add current chart to dashboard** creates ordinary Statistics Graph Chart Card cards from the currently rendered graphs.
 
-![Period selector menu with both dashboard export formats and Auto hide](images/add-current-panel-to-dashboard.png)
+![Period selector menu with both dashboard export formats and Auto hide](images/dashboard-export-menu-v2.png)
 
 Both formats are snapshots of the current panel and default to the full width of a Sections dashboard.
 
