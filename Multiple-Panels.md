@@ -20,7 +20,9 @@ Each panel keeps its own:
 - loaded bookmark and unsaved-change state;
 - date and day time range;
 - comparison period and comparison count;
+- comparison-banner visibility;
 - graph and entity settings;
+- panel-specific entity display names and running-total choices;
 - automatic or fine-detail state;
 - Undo and Redo stacks.
 

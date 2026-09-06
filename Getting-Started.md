@@ -37,9 +37,9 @@ Chart History and Bookmarks remain shared, so they can be opened from any panel.
 
 ## Date control
 
-The floating control at the bottom uses Home Assistant's Energy period selector. Select its date label to choose a preset or custom range. The arrows move backward and forward by the current range. Day views also show a time control for limiting the visible hours.
+The floating control at the bottom is Advanced History's shared period selector. Select its date label to choose a preset or custom range. The arrows move backward and forward by the current range. Day views also show a time control for limiting the visible hours. The selector uses Home Assistant's native date controls but does not depend on the Energy dashboard.
 
-This selector is initialized by Advanced History itself. It works even when the Home Assistant Energy dashboard has not been configured and no Energy date-selection card exists on another dashboard.
+Its three-dot menu provides comparison, data download, dashboard export and auto-hide actions. Comparison options are also available beside the Y1 heading. See [[Dates and Comparisons]].
 
 When the last target is removed, the period returns to **Today** and comparison is cleared. The chart that was active before clearing remains available in History. If the current chart has unsaved work, Advanced History first offers to save it or create a bookmark before clearing.
 
@@ -49,7 +49,7 @@ The settings cog in each graph header edits only that graph in the current chart
 
 ## Add the current panel to a dashboard
 
-Open a graph's three-dot menu and select **Add current panel to dashboard** to export every graph in the active panel as ordinary Statistics Graph Chart Card dashboard cards. Home Assistant's native placement flow lets you choose an editable dashboard and view. See [[Add the Current Panel to a Dashboard]] for exported settings, synchronized card date pickers and the YAML fallback.
+Open the period selector's three-dot menu and select **Add current panel to dashboard** to export the active panel as an interactive Advanced History dashboard card. Select **Add current chart to dashboard** when you instead want ordinary Statistics Graph Chart Card cards. Home Assistant's native placement flow lets you choose or create an editable dashboard view. See [[Add the Current Panel to a Dashboard]] for the differences, exported settings and YAML fallback.
 
 ## Open a dashboard card in Advanced History
 

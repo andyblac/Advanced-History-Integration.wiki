@@ -28,6 +28,12 @@ If YAML was saved while testing a beta release from before version 1.0.0, update
 3. Restart Home Assistant.
 4. Refresh the browser.
 
+## Local development builds
+
+Repository developers should run `python3 scripts/build_dev.py` after completing and testing an integration or frontend change and before uploading the local build. The builder increments the tracked counter in `dev-build.json`, injects development metadata into the packaged integration, and creates `dist/advanced_history-dev-<build>.zip`. The counter resets to 1 when the manifest version changes.
+
+Installed development builds display the manifest version followed by `-dev.<build>` beneath the Advanced History title, making the exact local package easy to identify. The generated `build.json` and ZIP are build artifacts and are not committed. Documentation-only, test-only and repository-metadata-only changes do not require a development build.
+
 ## Confirm the loaded version
 
 The integration version appears in Home Assistant's integration details. The frontend also writes its loaded version to the browser console.

@@ -67,6 +67,6 @@ To return a current chart to Automatic detail, open its chart editor and select 
 
 Fine detail applies only while the selected range qualifies for Large-Range Detail. Other chart options are not changed by this feature. More Info graphs retain their independent `auto_scale_points` configuration, and state timelines remain raw.
 
-Fine detail defaults the Group By picker to visible so the active grouping can be inspected or changed. Explicitly enabling a resolution picker instead opts that chart into manual detail control.
+Fine detail defaults the Group By picker to visible so the active grouping can be inspected or changed. When you choose another value in that picker, the warning banner updates to name the grouping actually selected. Explicitly enabling a resolution picker instead opts that chart into manual detail control.
 
 The active mode and grouping are included in the privacy-safe Diagnostics report.

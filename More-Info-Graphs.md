@@ -35,7 +35,7 @@ Select **Open visual editor** below either YAML field to edit those More Info de
 ## Default behavior
 
 - Numeric entities use a timeline graph.
-- Climate entities graph available current and target temperature attributes together, matching Home Assistant's native History treatment.
+- Climate entities graph available current and target temperature attributes together, use Home Assistant's native attribute colours, and shade recorded HVAC modes behind the lines.
 - Humidifier entities graph available current and target humidity attributes together.
 - Water-heater entities graph available current and target temperature attributes together.
 - Numeric values use the entity's configured Home Assistant display precision unless the entity or card YAML explicitly sets `decimals`.
@@ -85,6 +85,7 @@ Numeric and state-timeline defaults are stored in separate YAML fields. Shared p
 auto_scale_points: true
 card_background_color: transparent
 card_border: false
+card_border_radius: 0
 card_padding: 0
 card_shadow: false
 date_picker_default_mode: last_24h
@@ -154,7 +155,7 @@ The Activity section below the graph follows the range selected by either picker
 
 ![A More Info week range with the matching Activity entries](images/more-info-activity.png)
 
-The More Info date and interval pickers are independent from the floating Energy-style selector in the Advanced History sidebar panel.
+The More Info date and interval pickers are independent from the shared floating period selector in the Advanced History sidebar panel.
 
 ## Show more
 

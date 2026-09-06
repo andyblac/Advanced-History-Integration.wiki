@@ -1,30 +1,54 @@
 # Add the Current Panel to a Dashboard
 
-Open any graph's three-dot menu and select **Add current panel to dashboard** to turn the active panel into ordinary dashboard cards. The action exports every graph in the active panel, regardless of which graph's menu opened it.
+Open the floating period selector's three-dot menu to add the active chart to a Home Assistant dashboard. Two export formats are available:
 
-![Graph menu containing Add current panel to dashboard](images/add-current-panel-to-dashboard.png)
+- **Add current panel to dashboard** creates one interactive Advanced History card containing the complete panel.
+- **Add current chart to dashboard** creates ordinary Statistics Graph Chart Card cards from the currently rendered graphs.
 
-## Placement
+Both formats are snapshots of the current panel and default to the full width of a Sections dashboard.
+
+## Advanced History dashboard card
+
+**Add current panel to dashboard** is the recommended format when you want the panel's coordinated controls on a dashboard. It creates a `custom:advanced-history-sgcc-card` containing the current numeric and state graphs.
+
+![Advanced History dashboard card with climate mode shading and shared date controls](images/advanced-history-dashboard-card.png)
+
+The dashboard card retains:
+
+- the selected entities and attributes, including Y1 and Y2 assignment and custom display names;
+- hidden-series state and whole-axis visibility controls;
+- graph and entity presentation options;
+- the shared date and day-time-range controls;
+- comparison choice, count, Y2 inclusion and optional comparison banner;
+- automatic or selected grouping and synchronized child-chart scaling;
+- per-entity and per-axis running totals;
+- climate-mode shading; and
+- synchronized download, tooltip, zoom and scrolling behaviour across its child graphs.
+
+Date, time, grouping and comparison interactions update every child graph together. Dashboard cards with the same date-picker group also follow one another. The download button saves one graph as CSV or packages multiple graphs into a ZIP.
+
+The card does not include Advanced History's target pickers, bookmarks, panel tabs, Undo/Redo or chart History. Later changes made in the sidebar panel do not alter an exported card.
+
+### Edit the dashboard card
+
+Open Home Assistant's card editor after adding the card. The **Advanced History Card** section controls its title, whether date navigation is shown, and the group used to synchronize compatible cards. When the exported panel contains both graph types, separate **Numeric history** and **State history** tabs expose the applicable Statistics Graph Chart Card editor.
+
+Runtime date, grouping and comparison selections survive dashboard reconnects and refreshes. Save the dashboard after editing its card configuration when you want those configuration changes stored in the dashboard itself.
+
+## Native chart export
+
+Select **Add current chart to dashboard** when you want standalone `custom:statistics-graph-chart-card` configurations without the Advanced History wrapper. Each rendered numeric or state graph becomes an independent card. Cards exported together share Statistics Graph Chart Card groups so their date picker, grouping, tooltip, zoom and scrolling controls remain synchronized.
+
+Native export preserves resolved entities and selected attributes, entity options, colours, axes, state maps, comparisons, current grouping and aggregation, and supported graph display settings. It does not support Advanced History's running-total transform; if running total is active, the export dialog warns that the native cards will use the underlying series instead.
+
+## Hidden and deselected entities
+
+If the panel contains deselected targets, the suggestion dialog shows **Hide entities on load**. It is disabled by default, leaving those rows at `enabled: false` so the exported dashboard card matches the panel. Turn the option on to export them with `enabled: true` and `auto_hide: true`: they start without a plotted series. Existing card- and entity-level legend settings are preserved. No deselected entity is omitted. The YAML fallback provides the same choice.
+
+## Placement and new views
 
 Advanced History opens Home Assistant's native **Add to dashboard** flow. Select an editable dashboard and view, review the card preview, and then select **Add to dashboard**. Home Assistant controls which dashboards and views the current user may edit.
 
-If Home Assistant's native placement flow is unavailable, Advanced History shows copyable YAML. When the panel has two graphs, the fallback YAML uses a vertical stack so both cards can be copied in one operation.
+The view chooser also offers **Add view**. Enter a title and select a Sections or Masonry layout to create the destination view without leaving the export flow.
 
-## What is exported
-
-Each visible graph becomes an independent `custom:statistics-graph-chart-card` configuration. Numeric and state-history graphs are exported together. The export preserves:
-
-- resolved entities and selected attributes;
-- entity options, colours, primary and secondary axes, and state maps;
-- comparisons, grouping, aggregation, detail, and graph display settings; and
-- the current panel's sensible date-picker mode when the card supports it.
-
-Every export operation creates a new date-picker group. Cards exported together share that group and use the Statistics Graph Chart Card's internal date picker, so changing one picker keeps the exported graphs synchronized.
-
-If the panel contains deselected targets, the suggestion dialog shows **Hide entities on load**. It is disabled by default, leaving those rows at `enabled: false` so the exported dashboard card matches the panel. Turn the option on to export them with `enabled: true` and `auto_hide: true`: they start without a plotted series. Existing card- and entity-level legend settings are preserved, so hidden entities appear dimmed only when the panel already used the legend for them. No deselected entity is omitted. The YAML fallback provides the same choice.
-
-## Snapshot behaviour
-
-Exported cards are snapshots. They do not refer back to Advanced History, its target pickers, or the Energy date picker. Later panel changes do not alter cards already added to a dashboard.
-
-Advanced History removes `energy_date_sync`, `energy_collection_key`, calculated state-timeline heights, temporary grid sizing, and other panel-only placement values before opening the dashboard flow. The exported cards do not require Orbit Cards and remain editable in the Statistics Graph Chart Card visual editor.
+If Home Assistant's native placement flow is unavailable, Advanced History shows copyable YAML for the selected export format. When native chart export contains two graphs, the fallback YAML uses a vertical stack so both cards can be copied in one operation.

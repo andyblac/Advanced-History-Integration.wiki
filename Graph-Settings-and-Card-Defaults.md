@@ -102,8 +102,8 @@ The automatic option is visible in the current chart's visual and code editors. 
 
 ## Options managed by the integration
 
-- `energy_date_sync: true` is enforced because both generated graphs must follow the shared Energy selector.
 - `hours_to_show` follows the active date and time selection.
+- Numeric and state graphs receive the shared Advanced History period directly; legacy `energy_date_sync` and `energy_collection_key` values are not used by the panel.
 - State-timeline `height`, `chart_mode`, raw grouping and point scaling are managed automatically to preserve every state transition.
 - Numeric `auto_scale_points` inherits its default from the panel-wide **Automatic detail** setting. An explicit numeric default or current-chart option takes precedence.
 - Saving `auto_scale_points`, `points_per_hour` or `group_by`, or enabling a PPH/Group By picker, opts that numeric chart out of Automatic/Fine detail and hides its detail banner. Select **Reset** in the chart editor to remove current-chart overrides and restore automatic control; manual Numeric chart options still take precedence.

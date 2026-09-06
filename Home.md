@@ -36,6 +36,7 @@ These features follow the available screen width, not the physical device type.
 
 ## Card integrations
 
+- [[Add the Current Panel to a Dashboard]] — export an interactive Advanced History card or native Statistics Graph Chart Card cards.
 - [[Advanced History API]] — open a custom card's current chart in Advanced History.
 
 ## Help and maintenance

@@ -14,6 +14,8 @@ You can combine target types and select more than one target at a time. Duplicat
 
 On wider desktop and tablet layouts, the target area is divided into **Y1 Primary axis** and **Y2 Secondary axis** pickers. Add targets on the left for the normal Y1 scale, or on the right for an independent Y2 scale. Y1 uses Home Assistant's native success colour and Y2 uses the active theme's primary colour, making the target chips and graph axes easy to distinguish. If only Y1 is in use, its target area expands across the available width.
 
+Select the **Y1** or **Y2** badge to hide every currently visible series on that axis. Select the muted badge again to restore them. The badge reflects changes made through individual entity controls or the graph legend, so it also acts as a quick indication that the whole axis is hidden.
+
 Y2 selection is available only at those wider screen widths. A bookmark containing Y2 targets can still be opened and viewed on mobile, but its secondary-axis targets cannot be edited there.
 
 While comparison is enabled, the comparison button beside the Y2 heading controls whether secondary-axis targets also receive the selected comparison periods. Disable it to keep Y2 as current-period data while Y1 continues to show its comparisons. The choice is retained with the panel, bookmarks, chart History, Undo and Redo.
@@ -33,7 +35,7 @@ At least one value must remain selected. For a categorical attribute, enter the 
 
 The tune button is shown for entities selected directly. Entities resolved from an area or device continue to use their normal state.
 
-Climate, humidifier and water-heater entities automatically use Home Assistant-style current and target attributes when those attributes are available. Open the attribute selector to change which of them are displayed.
+Climate, humidifier and water-heater entities automatically use Home Assistant-style current and target attributes when those attributes are available. Open the attribute selector to change which of them are displayed. Climate graphs use Home Assistant's native attribute colours and add translucent spans for recorded HVAC modes such as heating, cooling, automatic, dry and fan-only.
 
 The attribute-selection dialog includes the entity's area name when available, making entities with similar friendly names easier to distinguish.
 
@@ -45,8 +47,8 @@ Attribute selections and categorical value maps are part of the current chart. T
 
 The original Home Assistant target chips mirror the chart legend's show/hide behaviour without changing your selection:
 
-- Select the body of a target chip to hide its data from the chart.
-- Select the muted chip again to show its data.
+- Select the entity or target icon at the start of a chip to hide its data from the chart.
+- Select the icon on the muted chip again to show its data.
 - Hiding an area or device hides all data contributed by that target.
 - The chip's close icon still removes the target completely.
 
@@ -66,6 +68,8 @@ If the chart is new or the loaded bookmark has unsaved changes, clearing every t
 
 When multiple entities have the same friendly name, it can be difficult to tell them apart. Advanced History appends the entity's area name unless that area is already included in the friendly name.
 
+Double-click an explicitly selected entity chip to edit its display name for the current chart. Press Enter or move focus away to save it; press Escape to cancel. Clear the custom name to return to the Home Assistant or registry name. The override changes the chip and graph label only—it does not rename the Home Assistant entity—and is retained by panels, Undo/Redo, Bookmarks, chart History, share links and dashboard export.
+
 Enabled registry entities remain available in the target picker while their integration or device is temporarily unavailable, even when Home Assistant has no current state for them. Existing entity selections also remain visible if an entity has been renamed or removed, so they can be identified and removed deliberately instead of disappearing silently. An unavailable entity's target chip uses Home Assistant's unavailable colour.
 
 ## Numeric and state graphs
@@ -77,7 +81,7 @@ Resolved entities are separated automatically:
 
 When both graph types are present, they are always rendered as separate graphs and those automatic headings identify each one. This also applies to a mixed Statistics Graph Chart Card opened through the Advanced History API. A single-type graph omits the automatic heading unless `card_header` is explicitly configured. Numeric graphs respect an explicitly selected numeric `chart_mode`; state-history graphs remain locked to `state_timeline`.
 
-Both graphs follow the same Energy date range. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
+Both graphs follow the same shared period selection. Current graph settings and supported entity-specific options are passed to Statistics Graph Chart Card.
 
 ![State-history timelines for several entity types](images/state-timeline.png)
 
@@ -88,6 +92,14 @@ Advanced History also supplies Home Assistant's native state mappings and colour
 State timelines collapse to the minimum height needed by their rows, comparison rows, wrapped labels and x-axis. Numeric charts instead default to responsive `height: auto`; their height can still be overridden in Numeric chart options or the current chart editor. See [[Graph Settings and Card Defaults#responsive-graph-height]].
 
 For long periods, Advanced History can use Automatic detail to let the card choose an appropriate grouping, or Fine detail when a closer view is needed. See [[Large-Range Detail]].
+
+## Running totals
+
+Numeric entities with `state_class: total` or `state_class: total_increasing` can be displayed as a running total for the selected period. Select the sigma button on an eligible entity chip to toggle that entity, or use the sigma button beside Y1 or Y2 to toggle every compatible entity on that axis.
+
+Advanced History first calculates each bucket's change and then accumulates those changes from the beginning of the displayed period. Each comparison period receives its own running total. Attribute rows and entities without a compatible state class are not transformed.
+
+Running-total choices are retained by panels, Undo/Redo, Bookmarks, chart History, share links and the Advanced History dashboard card. Ordinary Statistics Graph Chart Card export cannot reproduce this Advanced History transform and displays a warning before exporting without it.
 
 ## Data-source badges
 

@@ -84,7 +84,7 @@ Multiple rows for the same entity are retained as that entity's selected attribu
 
 Dashboard-only layout fields and properties managed by the panel itself are intentionally omitted, including `type`, `grid_options`, `layout_options`, `view_layout`, `visibility` and `show_advanced_history_button`.
 
-Advanced History keeps a handed-off Statistics Graph Chart Card as a single graph when all imported rows use the same graph type, preserving its compatible presentation settings while adding the larger workspace, target controls, Energy date picker and comparisons. If the card mixes numeric and categorical rows, Advanced History separates them into **Numeric history** and **State history** graphs so each can use its correct chart mode and settings.
+Advanced History keeps a handed-off Statistics Graph Chart Card as a single graph when all imported rows use the same graph type, preserving its compatible presentation settings while adding the larger workspace, target controls, shared period selector and comparisons. If the card mixes numeric and categorical rows, Advanced History separates them into **Numeric history** and **State history** graphs so each can use its correct chart mode and settings.
 
 For a handed-off numeric graph, Advanced History preserves the compatible `height` setting from the originating card. `height: auto` uses the responsive panel layout, while an explicit numeric height remains a fixed override. State-timeline height is calculated automatically from the rows and labels it renders.
 
@@ -206,7 +206,7 @@ window.advancedHistory.openCard({
 - Dates may be JavaScript `Date` objects or values accepted by the `Date` constructor.
 - `compare` is optional and may contain the active comparison value.
 
-When `period` is omitted, Advanced History retains the current Energy date-picker selection.
+When `period` is omitted, Advanced History retains the current period selection when replacing a chart; a newly appended panel uses its normal initial period.
 
 ## Return value
 
