@@ -30,6 +30,8 @@ If server synchronization is temporarily unavailable, the bookmark remains cache
 
 Use the actions in the Bookmarks dialog to restore, rename or delete saved items. Select the pencil button to rename one of your bookmarks without changing its chart. Each summary shows its target count, period, whether comparison is on or off, and save time. Drag the handle beside one of your bookmarks to reorder it; with a keyboard, focus the handle and use Arrow Up, Arrow Down, Home or End. Names and order are synchronized with your bookmark library. Shared bookmarks and another user's administrator-visible library remain read-only.
 
+![Bookmark library with rename, reorder, sharing and delete controls](images/bookmarks-rename-reorder.png)
+
 Deleting a published bookmark also removes its entry from **Shared**; clearing your bookmark library removes all shares owned by that library. A user who still has a deleted or unpublished alias open keeps the last rendered chart in read-only mode and is told that the shared chart is no longer available when it next refreshes.
 
 When you load one of your own bookmarks and then change its targets, selected attributes, date or time range, comparison, visibility, or graph settings, an **Update** icon appears beside that bookmark's delete icon. Select it to replace the saved bookmark with the current chart.
