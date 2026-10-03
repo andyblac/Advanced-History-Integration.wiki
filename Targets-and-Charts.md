@@ -16,6 +16,8 @@ On Home Assistant **2026.9 or newer**, Advanced History uses the native target s
 
 The panes can be collapsed independently. Their open or closed state is retained for each panel and restored after a reload. On a narrow mobile layout, selecting an axis chip opens that axis in Home Assistant's native target sheet, so both Y1 and Y2 targets can be edited.
 
+![Home Assistant 2026.9 target sidebars with Y1 and Y2 open](images/target-sidebars.png)
+
 Home Assistant 2026.8 and earlier automatically use the previous inline Y1/Y2 picker. To keep that layout on 2026.9 or newer, enable **Use legacy inline target pickers** in the Advanced History integration settings. The legacy layout exposes Y2 editing only at wider screen widths.
 
 ## Primary and secondary axes
