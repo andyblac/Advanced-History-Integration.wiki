@@ -4,7 +4,7 @@ Advanced History is a Home Assistant custom integration that provides a familiar
 
 It is designed for quickly selecting areas, devices, entities and individual entity attributes, then exploring their history without creating a permanent dashboard card first.
 
-![Advanced History with multiple panels, dual Y axes and yearly comparisons](images/advanced-history-overview.png)
+![Advanced History with multiple panels, dual Y axes and yearly comparisons](images/advanced-history-overview-v2.png)
 
 > **Required dependency:** Statistics Graph Chart Card **v3.32 or newer** must be installed separately. Multiple panels require **v4.02 or newer**, and embedded state-history strips require **v4.03 or newer**. Advanced History detects when the card is missing and provides an **Install using HACS** link.
 
