@@ -10,6 +10,8 @@ Every panel containing numeric history has a **Detail** button beside Y1. It pro
 | **Fine** | Disables automatic point scaling and applies a finer range-aware resolution. The Group By picker remains available for adjustment. |
 | **Manual** | Disables automatic point scaling and shows both the Points per Hour and Group By pickers. Use this when you want direct control. |
 
+![Detail menu with Auto, Fine, Manual and banner controls](images/detail-mode-menu.png)
+
 Fine detail can take longer to process and render, especially with many entities or comparison enabled.
 
 The Fine presets are:
