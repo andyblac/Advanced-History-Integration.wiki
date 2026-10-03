@@ -9,15 +9,16 @@ Open **Settings → Devices & services → Advanced History**. The integration h
 | **Sidebar icon** | Material Design icon used for the sidebar item. |
 | **Maximum tabs** | Maximum number of independent desktop panels that can be open. The default is 10. |
 | **Maximum entities** | Safety limit for entities resolved from selected targets. |
-| **Automatic detail** | Sets the inherited automatic point-scaling default for numeric panel charts; explicit chart options can override it. Long ranges also receive an option to show finer detail. |
-| **Automatic detail threshold (days)** | Minimum range length that activates Automatic/Fine detail controls. The default is 31 days. |
+| **Automatic detail** | Sets the inherited automatic point-scaling default for numeric configurations that do not carry a saved chart mode. The current chart's Auto, Fine or Manual selection takes precedence. |
+| **Automatic detail threshold (days)** | Retained for compatibility with charts saved before the v2.2 detail-mode control. In v2.2, the Detail menu is available for every numeric range. |
 | **Include hidden entities** | Includes hidden registry entities when resolving area and device targets. |
+| **Use legacy inline target pickers** | On Home Assistant 2026.9 or newer, replaces the native Y1/Y2 target sidebars with the previous inline picker layout. Home Assistant 2026.8 and earlier use the inline layout automatically. |
 | **Graph card module URL** | Optional explicit resource URL when automatic card detection fails. |
 | **Numeric chart options** | Statistics Graph Chart Card defaults applied only to numeric panel charts. Numeric charts default to responsive `height: auto`, which can be replaced by an explicit height. |
 | **State chart options** | Defaults applied only to state-timeline panel charts. Raw grouping, point scaling, chart mode and minimum required height are managed automatically. |
 | **Administrators only** | Restricts the sidebar panel to administrator users. |
 
-See [[Large-Range Detail]] for mode behaviour, grouping and Card Defaults interaction.
+See [[Large-Range Detail]] for Auto, Fine and Manual mode behaviour.
 
 ## More-Info settings
 

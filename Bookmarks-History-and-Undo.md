@@ -9,11 +9,12 @@ Bookmarks are named, reusable chart snapshots. A bookmark stores:
 - selected areas, devices, and entities;
 - start and end dates;
 - day time range, when configured;
-- comparison period and comparison count;
+- comparison period and independent Y1/Y2 comparison counts;
 - comparison-banner visibility;
+- Auto, Fine or Manual detail mode and detail-banner visibility;
 - current graph-card settings;
 - entity-specific styling;
-- panel-specific entity display names and running-total choices;
+- panel-specific entity display names, running-total choices and embedded state-strip layout;
 - selected entity states and attributes, including categorical value maps;
 - graph height and default hours.
 
@@ -27,7 +28,7 @@ Shared aliases refresh from the owner's authoritative bookmark when they are ope
 
 If server synchronization is temporarily unavailable, the bookmark remains cached on the current device and synchronization is retried later.
 
-Use the actions in the Bookmarks dialog to restore or delete saved items. Each summary shows its target count, period, whether comparison is on or off, and save time. Drag the handle beside one of your bookmarks to reorder it; with a keyboard, focus the handle and use Arrow Up, Arrow Down, Home or End. The new order is synchronized with your bookmark library. Shared bookmarks and another user's administrator-visible library remain read-only.
+Use the actions in the Bookmarks dialog to restore, rename or delete saved items. Select the pencil button to rename one of your bookmarks without changing its chart. Each summary shows its target count, period, whether comparison is on or off, and save time. Drag the handle beside one of your bookmarks to reorder it; with a keyboard, focus the handle and use Arrow Up, Arrow Down, Home or End. Names and order are synchronized with your bookmark library. Shared bookmarks and another user's administrator-visible library remain read-only.
 
 Deleting a published bookmark also removes its entry from **Shared**; clearing your bookmark library removes all shares owned by that library. A user who still has a deleted or unpublished alias open keeps the last rendered chart in read-only mode and is told that the shared chart is no longer available when it next refreshes.
 
@@ -55,10 +56,11 @@ The link includes the information required to recreate the chart:
 - selected and hidden targets;
 - start and end dates;
 - day time range, when configured;
-- comparison period and comparison count;
+- comparison period and independent Y1/Y2 comparison counts;
 - comparison-banner visibility;
+- Auto, Fine or Manual detail mode and detail-banner visibility;
 - current graph-card and entity settings;
-- panel-specific entity display names and running-total choices;
+- panel-specific entity display names, running-total choices and embedded state-strip layout;
 - selected entity states and attributes, including categorical value maps;
 - graph height and default hours.
 

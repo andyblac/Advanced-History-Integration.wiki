@@ -10,13 +10,21 @@ Advanced History uses Home Assistant's native target picker and supports:
 
 You can combine target types and select more than one target at a time. Duplicate resolved entities are automatically removed.
 
+## Target-picker layouts
+
+On Home Assistant **2026.9 or newer**, Advanced History uses the native target sidebar layout by default. Y1 appears in the left target pane and Y2 in the right pane. The axis chips above the chart show each axis's resolved-entity count and open or close its pane. Each pane also keeps its own Home Assistant type and integration filters.
+
+The panes can be collapsed independently. Their open or closed state is retained for each panel and restored after a reload. On a narrow mobile layout, selecting an axis chip opens that axis in Home Assistant's native target sheet, so both Y1 and Y2 targets can be edited.
+
+Home Assistant 2026.8 and earlier automatically use the previous inline Y1/Y2 picker. To keep that layout on 2026.9 or newer, enable **Use legacy inline target pickers** in the Advanced History integration settings. The legacy layout exposes Y2 editing only at wider screen widths.
+
 ## Primary and secondary axes
 
-On wider desktop and tablet layouts, the target area is divided into **Y1 Primary axis** and **Y2 Secondary axis** pickers. Add targets on the left for the normal Y1 scale, or on the right for an independent Y2 scale. Y1 uses Home Assistant's native success colour and Y2 uses the active theme's primary colour, making the target chips and graph axes easy to distinguish. If only Y1 is in use, its target area expands across the available width.
+Add targets to **Y1 Primary axis** for the normal scale, or to **Y2 Secondary axis** for an independent scale. Y1 uses Home Assistant's native success colour and Y2 uses the active theme's primary colour, making the target rows, axis controls and graph axes easy to distinguish.
 
 Select the **Y1** or **Y2** badge to hide every currently visible series on that axis. Select the muted badge again to restore them. The badge reflects changes made through individual entity controls or the graph legend, so it also acts as a quick indication that the whole axis is hidden.
 
-Y2 selection is available only at those wider screen widths. A bookmark containing Y2 targets can still be opened and viewed on mobile, but its secondary-axis targets cannot be edited there.
+With the Home Assistant 2026.9 target sidebars, Y2 can also be selected and edited on mobile. In the legacy inline layout, a bookmark containing Y2 targets can still be opened and viewed on mobile, but its secondary-axis targets cannot be edited there.
 
 While comparison is enabled, the comparison button beside the Y2 heading controls whether secondary-axis targets also receive the selected comparison periods. Disable it to keep Y2 as current-period data while Y1 continues to show its comparisons. The choice is retained with the panel, bookmarks, chart History, Undo and Redo.
 
@@ -28,14 +36,14 @@ An explicitly selected entity chip has a tune button beside it when the entity o
 
 - **Entity state** graphs the entity's normal state.
 - Numeric attributes are added as numeric-history lines.
-- Categorical attributes are added as state-timeline rows.
+- Categorical and boolean attributes are added as state-timeline rows.
 - More than one value from the same entity can be selected at once.
 
-At least one value must remain selected. For a categorical attribute, enter the possible recorded values as a comma-separated list. Advanced History uses that list to create the state map for the timeline; labels and colours can then be customised in Graph settings.
+At least one value must remain selected. For a categorical attribute, enter the possible recorded values as a comma-separated list. Advanced History uses that list to create the state map for the timeline; labels and colours can then be customised in Graph settings. Boolean attributes automatically offer `true` and `false`, using distinct active and inactive colours.
 
 The tune button is shown for entities selected directly. Entities resolved from an area or device continue to use their normal state.
 
-Climate, humidifier and water-heater entities automatically use Home Assistant-style current and target attributes when those attributes are available. Open the attribute selector to change which of them are displayed. Climate graphs use Home Assistant's native attribute colours and add translucent spans for recorded HVAC modes such as heating, cooling, automatic, dry and fan-only.
+Climate, humidifier and water-heater entities automatically use Home Assistant-style current and target attributes when those attributes are available. Open the attribute selector to change which of them are displayed. Climate graphs use Home Assistant's native attribute colours and add translucent spans for recorded active HVAC actions such as heating, cooling, drying, fan, defrosting and preheating.
 
 The attribute-selection dialog includes the entity's area name when available, making entities with similar friendly names easier to distinguish.
 
@@ -45,10 +53,10 @@ Attribute selections and categorical value maps are part of the current chart. T
 
 ## Temporarily hiding targets
 
-The original Home Assistant target chips mirror the chart legend's show/hide behaviour without changing your selection:
+Home Assistant's target rows or chips mirror the chart legend's show/hide behaviour without changing your selection:
 
-- Select the entity or target icon at the start of a chip to hide its data from the chart.
-- Select the icon on the muted chip again to show its data.
+- Select the entity or target icon at the start of a row or chip to hide its data from the chart.
+- Select the icon on the muted row or chip again to show its data.
 - Hiding an area or device hides all data contributed by that target.
 - The chip's close icon still removes the target completely.
 
@@ -91,7 +99,9 @@ Advanced History also supplies Home Assistant's native state mappings and colour
 
 State timelines collapse to the minimum height needed by their rows, comparison rows, wrapped labels and x-axis. Numeric charts instead default to responsive `height: auto`; their height can still be overridden in Numeric chart options or the current chart editor. See [[Graph Settings and Card Defaults#responsive-graph-height]].
 
-For long periods, Advanced History can use Automatic detail to let the card choose an appropriate grouping, or Fine detail when a closer view is needed. See [[Large-Range Detail]].
+When a timeline contains both numeric and state-history series, the state-strips button beside Y1 can place the state rows beneath the numeric plot in the same graph. Select it again to return to separate **Numeric history** and **State history** graphs. Embedded state strips require Statistics Graph Chart Card **v4.03 or newer** and are retained by panels, bookmarks, chart History, share links and the Advanced History dashboard card.
+
+Numeric charts provide Auto, Fine and Manual detail modes. See [[Large-Range Detail]].
 
 ## Running totals
 

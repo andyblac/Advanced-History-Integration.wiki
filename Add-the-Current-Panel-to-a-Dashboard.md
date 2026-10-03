@@ -21,21 +21,22 @@ The dashboard card retains:
 - hidden-series state and whole-axis visibility controls;
 - graph and entity presentation options;
 - the shared date and day-time-range controls;
-- comparison choice, count, Y2 inclusion and optional comparison banner;
-- automatic or selected grouping and synchronized child-chart scaling;
+- comparison choice, independent Y1/Y2 counts, Y2 inclusion and optional comparison banner;
+- Auto, Fine or Manual detail mode, optional detail banner and synchronized child-chart scaling;
 - per-entity and per-axis running totals;
-- climate-mode shading; and
+- optional embedded state-history strips;
+- active climate-action shading; and
 - synchronized download, tooltip, zoom and scrolling behaviour across its child graphs.
 
-Date, time, grouping and comparison interactions update every child graph together. Dashboard cards with the same date-picker group also follow one another. The download button saves one graph as CSV or packages multiple graphs into a ZIP.
+Date, time, grouping and comparison interactions update every child graph together. Dashboard cards with the same date-picker group also follow one another. When enabled in the card editor, the download button saves one graph as CSV or packages multiple graphs into a ZIP.
 
 The card does not include Advanced History's target pickers, bookmarks, panel tabs, Undo/Redo or chart History. Later changes made in the sidebar panel do not alter an exported card.
 
 ### Edit the dashboard card
 
-Open Home Assistant's card editor after adding the card. The **Advanced History Card** section controls its title, whether date navigation is shown, and the group used to synchronize compatible cards. When the exported panel contains both graph types, separate **Numeric history** and **State history** tabs expose the applicable Statistics Graph Chart Card editor.
+Open Home Assistant's card editor after adding the card. The **Advanced History Card** section controls its title, whether date navigation and the download button are shown, and the group used to synchronize compatible cards. When the exported panel contains both graph types, separate **Numeric history** and **State history** tabs expose the applicable Statistics Graph Chart Card editor.
 
-Runtime date, grouping and comparison selections survive dashboard reconnects and refreshes. Save the dashboard after editing its card configuration when you want those configuration changes stored in the dashboard itself.
+Runtime date, grouping, detail, comparison and legend-visibility selections survive dashboard reconnects and refreshes. Graph-editor and legend visibility changes are written back through Home Assistant's card configuration flow; save the dashboard when prompted so they remain part of the dashboard configuration.
 
 ## Native chart export
 

@@ -59,7 +59,7 @@ The optional comparison banner names every actual period represented by the comp
 
 When a graph has a single visible Y1 series, Advanced History assigns distinct automatic colours to that series' comparison periods. This continues to work when other selected Y1 series are temporarily hidden. In a dual-axis chart, Y1 owns that comparison palette while it has a visible series; a single visible Y2 series uses it when every Y1 series is hidden.
 
-When Y2 targets are present, use the comparison button beside the Y2 heading to include or exclude the entire secondary axis from comparison. Excluding Y2 leaves its current-period lines visible while Y1 continues to use the selected comparison and count.
+When Y2 targets are present, its comparison button opens a second menu. Y2 inherits the comparison period chosen for Y1, but can be enabled or disabled independently and can use its own comparison count from 1 to 10. Excluding Y2 leaves its current-period lines visible while Y1 continues to use its selected comparisons. The comparison banner option is available from both axis menus and applies to the complete chart.
 
 For a day time range, **Previous period** places each earlier time slot sequentially before the selected slot. For example, comparing **06:00 – 08:00** with four previous periods draws **22:00 – 00:00**, **00:00 – 02:00**, **02:00 – 04:00**, **04:00 – 06:00**, then the selected **06:00 – 08:00** range. The comparison banner names each earlier time slot. **Yesterday**, **Last week**, **Last month**, and **Last year** compare the selected time range with the same hours in each earlier period.
 
@@ -70,7 +70,7 @@ Bookmarks and chart History store:
 - start date;
 - end date;
 - day time range, when configured;
-- comparison period and comparison count;
+- comparison period and independent Y1/Y2 comparison counts;
 - comparison-banner visibility.
 
 Restoring a saved chart reapplies its period before loading its graph data. A loading banner remains visible until data for the restored range arrives.

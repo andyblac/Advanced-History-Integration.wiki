@@ -6,7 +6,7 @@ It is designed for quickly selecting areas, devices, entities and individual ent
 
 ![Advanced History with multiple panels, dual Y axes, yearly comparisons and automatic detail](images/advanced-history-overview.png)
 
-> **Required dependency:** Statistics Graph Chart Card **v3.32 or newer** must be installed separately. Multiple panels require **v4.02 or newer**. Advanced History detects when the card is missing and provides an **Install using HACS** link.
+> **Required dependency:** Statistics Graph Chart Card **v3.32 or newer** must be installed separately. Multiple panels require **v4.02 or newer**, and embedded state-history strips require **v4.03 or newer**. Advanced History detects when the card is missing and provides an **Install using HACS** link.
 
 ## Start here
 
@@ -23,16 +23,13 @@ It is designed for quickly selecting areas, devices, entities and individual ent
 - [[Bookmarks History and Undo]]
 - [[Configuration Reference]]
 
-## Desktop / tablet only
+## Responsive layouts
 
-The following editing features are available on wider desktop and tablet layouts:
+Multiple independent panels—including adding, closing, renaming and rearranging tabs—are available on wider desktop and tablet layouts.
 
-- Multiple independent panels, including adding, closing, renaming and rearranging tabs.
-- Selecting and editing targets on the secondary **Y2** axis.
+On Home Assistant 2026.9 or newer, the native target sidebars make both Y1 and Y2 editable on mobile through target sheets. With the legacy inline target picker, mobile remains limited to Y1 editing; bookmarks containing Y2 targets can still be opened and viewed.
 
-Mobile uses a single-panel layout and does not show the Y2 target picker. Bookmarks containing Y2 targets can still be opened and viewed on mobile; the Y2 targets simply cannot be edited there.
-
-These features follow the available screen width, not the physical device type.
+Panel availability follows the screen width, not the physical device type.
 
 ## Card integrations
 

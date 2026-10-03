@@ -19,11 +19,12 @@ Each panel keeps its own:
 - selected and hidden targets;
 - loaded bookmark and unsaved-change state;
 - date and day time range;
-- comparison period and comparison count;
+- Y1 and Y2 comparison counts and the shared comparison period;
 - comparison-banner visibility;
 - graph and entity settings;
 - panel-specific entity display names and running-total choices;
-- automatic or fine-detail state;
+- Auto, Fine or Manual detail mode and detail-banner visibility;
+- target-sidebar filters and open or closed state;
 - Undo and Redo stacks.
 
 Panel tabs and their current charts are stored automatically in the browser. They are restored after leaving and returning to Advanced History, a page reload, a forced refresh, or a Home Assistant restart. There is no separate **Save panel** action.

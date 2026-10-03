@@ -72,7 +72,7 @@ Shared bookmarks are read-only live aliases rather than continuously pushed view
 
 ## A saved date range is not restored
 
-Wait for the period controls and saved-range loading banner to complete. The stored dates, day time range, comparison period, comparison count and banner visibility should be applied together.
+Wait for the period controls and saved-range loading banner to complete. The stored dates, day time range, comparison period, Y1/Y2 comparison counts and banner visibility should be applied together.
 
 If the selector is blank after returning from another dashboard, hard-refresh once and confirm that the current release is installed.
 
@@ -82,9 +82,9 @@ If the selector is blank after returning from another dashboard, hard-refresh on
 - Reduce **Maximum entities**.
 - Avoid including hidden entities unless needed.
 - Use a shorter date range for high-frequency data.
-- For a long range, select **Use automatic detail** if Fine detail is active.
+- Select **Auto** detail if Fine or Manual detail is producing too many points.
 
-See [[Large-Range Detail]] for the threshold and grouping controls.
+See [[Large-Range Detail]] for the Auto, Fine and Manual resolution controls.
 
 ## Privacy-safe diagnostics
 

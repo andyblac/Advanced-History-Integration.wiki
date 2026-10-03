@@ -35,7 +35,7 @@ Select **Open visual editor** below either YAML field to edit those More Info de
 ## Default behavior
 
 - Numeric entities use a timeline graph.
-- Climate entities graph available current and target temperature attributes together, use Home Assistant's native attribute colours, and shade recorded HVAC modes behind the lines.
+- Climate entities graph available current and target temperature attributes together, use Home Assistant's native attribute colours, and shade recorded active HVAC actions behind the lines.
 - Humidifier entities graph available current and target humidity attributes together.
 - Water-heater entities graph available current and target temperature attributes together.
 - Numeric values use the entity's configured Home Assistant display precision unless the entity or card YAML explicitly sets `decimals`.

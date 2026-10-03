@@ -105,8 +105,8 @@ The automatic option is visible in the current chart's visual and code editors. 
 - `hours_to_show` follows the active date and time selection.
 - Numeric and state graphs receive the shared Advanced History period directly; legacy `energy_date_sync` and `energy_collection_key` values are not used by the panel.
 - State-timeline `height`, `chart_mode`, raw grouping and point scaling are managed automatically to preserve every state transition.
-- Numeric `auto_scale_points` inherits its default from the panel-wide **Automatic detail** setting. An explicit numeric default or current-chart option takes precedence.
-- Saving `auto_scale_points`, `points_per_hour` or `group_by`, or enabling a PPH/Group By picker, opts that numeric chart out of Automatic/Fine detail and hides its detail banner. Select **Reset** in the chart editor to remove current-chart overrides and restore automatic control; manual Numeric chart options still take precedence.
+- Numeric resolution is controlled by the current chart's **Auto**, **Fine** or **Manual** detail mode. Auto and Fine replace conflicting resolution keys with their managed values; Manual disables automatic scaling and exposes the Points per Hour and Group By pickers.
+- The panel-wide **Automatic detail** setting remains the inherited default for older configurations without a saved detail mode. See [[Large-Range Detail]].
 - Numeric `height` and `chart_mode` remain editable; numeric height defaults to `auto`.
 - Comparison `period` and `periods_back` values follow the comparison banner. Sequential layout for a day time-range comparison is also managed automatically. Other comparison styling remains editable in the graph editor.
 
