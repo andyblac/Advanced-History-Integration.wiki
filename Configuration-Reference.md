@@ -18,6 +18,8 @@ Open **Settings → Devices & services → Advanced History**. The integration h
 | **State chart options** | Defaults applied only to state-timeline panel charts. Raw grouping, point scaling, chart mode and minimum required height are managed automatically. |
 | **Administrators only** | Restricts the sidebar panel to administrator users. |
 
+![Advanced History panel settings including the legacy inline target-picker option](images/advanced-history-settings.png)
+
 See [[Large-Range Detail]] for Auto, Fine and Manual mode behaviour.
 
 ## More-Info settings
